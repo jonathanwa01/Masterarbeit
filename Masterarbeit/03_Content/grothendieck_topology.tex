@@ -13,7 +13,7 @@ Conceptually, this follows the Yoneda philosophy, saying that an object can be s
 We work with the formulation of Grothendieck topologies in terms of covering families, which is the one used in \cite{stacks-project} and \cite{vistoli2007notes}.
 
 \begin{definition}[Site]\label{def:site}
-	(\cite[][Definition 2.24]{vistoli2007notes}, \cite[][Tag 00VH]{stacks-project})
+	(\cite[][Definition 2.24]{vistoli2007notes})
 	Let $\CatC$ be a category. A \emph{Grothendieck topology} on $\CatC$ assigns to each object $X\in\CatC$ a collection of families of morphisms $\{U_i\to X\}_{i\in I}$, called \emph{coverings} of $X$, such that:
 	\begin{enumerate}
 		\item If $V\to X$ is an isomorphism, then $\{V\to X\}$ is a covering.
@@ -39,19 +39,12 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 
 \begin{definition}[Standard topologies on schemes]\label{def:standard-sites}
-	(\cite[][Tags 020N, 0215, 021M]{stacks-project})
 	Let $\tau \in \{\mathrm{Zariski}, \text{\etale}, \mathrm{fppf}\}$. A family of morphisms of schemes $\{f_i:U_i \to X\}_{i\in I}$ is a \emph{$\tau$-covering} if
 	\begin{enumerate}
 		\item each $f_i$ is an open immersion (Zariski), \etale\ (\etale), or flat and locally of finite presentation (fppf), respectively, and
 		\item the family is jointly surjective, i.e.\ $X=\bigcup_{i\in I} f_i(U_i)$.
 	\end{enumerate}
 	We write $\Sch_\tau$ for the resulting site, and $(\SchOver{S})_\tau$ for the induced site on schemes over a fixed scheme $S$.
-\end{definition}
-
-\begin{definition}[fpqc covering]\label{def:fpqc-covering}
-	(\cite[][Tag 022B]{stacks-project})
-	A family of morphisms of schemes $\{f_i:U_i\to X\}_{i\in I}$ is an \emph{fpqc covering} if each $f_i$ is flat and for every affine open $V\subset X$ there are finitely many indices $i_1,\dots,i_n\in I$ and affine opens $W_k\subset U_{i_k}$ such that $V=\bigcup_{k=1}^n f_{i_k}(W_k)$.
-	In particular, an fpqc covering is jointly surjective.
 \end{definition}
 
 \begin{proposition}[Hierarchy of topologies]\label{prop:gross-topology-chain}
@@ -189,12 +182,10 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 	For higher groupoids, higher simplices are needed.
 \end{remark}
 
-%==========================================================
 \section{Sheaves and \v{C}ech descent}
-%==========================================================
+
 
 \begin{definition}[Sheaf on a site]\label{def:sheaf-on-cite}
-	(\cite[][Tag 00VM]{stacks-project})
 	Let $(\CatC,\tau)$ be a site and $F:\CatC^{\op}\to\Set$ a presheaf. Let $\mathcal{U}=\{f_i:U_i\to X\}_{i\in I}$ be a family of morphisms such that the fiber products $U_i\times_X U_j$ exist. We say that $F$ \emph{satisfies the sheaf condition for $\mathcal{U}$} if
 	\begin{equation}\label{eq:sheaf-condition-equalizer}
 		\begin{tikzcd}

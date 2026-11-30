@@ -27,7 +27,6 @@ Throughout this chapter, morphisms are morphisms of schemes. The definitions and
 \section{Definitions}
 
 \begin{definition}[Finiteness conditions]\label{def:lft-lfp}
-	(\cite[][Tags 01T2, 01TQ]{stacks-project})
 	A morphism of schemes $f:X\to Y$ is called
 	\emph{locally of finite type}, respectively
 	\emph{locally of finite presentation}, if for every
@@ -112,7 +111,6 @@ algebraically.
 
 
 \begin{definition}
-	(\cite[][Tag 01UU]{stacks-project})
 	Let $f:X\to Y$ be a morphism. The
 	sheaf of  differentials
 	$\Omega_{X/Y}$ is the quasi-coherent
@@ -144,7 +142,6 @@ algebraically.
 
 \begin{definition}[Unramified morphism]
 	\label{def:unramified-morphism}
-	(\cite[][Section 02G3]{stacks-project})
 	A morphism $f:X\to Y$ is \emph{unramified} if it
 	is locally of finite type and
 	\[
@@ -154,7 +151,6 @@ algebraically.
 
 \begin{definition}[\Etale\ morphism]
 	\label{def:etale-morphism}
-	(\cite[][Section 02GH]{stacks-project})
 	A morphism $f:X\to Y$ is \emph{\etale} if it is
 	flat, locally of finite presentation, and unramified.
 	
@@ -259,7 +255,7 @@ algebraically.
 	\mu:B\longrightarrow B,\qquad
 	b\longmapsto g'(x)b
 	\]
-	becomes an isomorphism after tensoring with $\kappa(\mathfrak{m}$.
+	becomes an isomorphism after tensoring with $\kappa(\mathfrak{m})$.
 	
 	Let $M=\operatorname{coker}(\mu)$.
 	This is a finite $A$-module, since it is a quotient
@@ -438,8 +434,8 @@ algebraically.
 \begin{lemma}[\Etale\ is local on the target]
 	\label{lem:etale-local-on-target}
 	(\cite[][Tag 02VN]{stacks-project})
-	Let $f:X\to Y$ be a morphism and let
-	$\{Y_i\to Y\}_{i\in I}$ be an fpqc covering.
+	Let $f:X\to Y$ be a morphism of schemes and let
+	$\{Y_i\to Y\}_{i\in I}$ be a collection of morphisms, faithfully flat and locally finite presentation such that $\coprod Y_i \to Y$ is surjective.
 	Then $f$ is \etale\ if and only if every
 	base change
 	\[
@@ -541,7 +537,6 @@ description.
 	ideal $\mathfrak m\subset A$, and hence every maximal ideal has $\mathfrak{ht}(\mathfrak{m}) = \dim(A_\mathfrak{ht}) = 0$.
 	It follows that every prime ideal of $A$ is maximal, i.e. $A$ is zero-dimensional.
 	Since $A$ is Noetherian, it is Artinian.
-	
 	The structure theorem for Artinian rings now gives
 	\[
 	A\cong\prod_{i=1}^{n}A_{\mathfrak m_i},
@@ -570,7 +565,7 @@ description.
 	Since the local rings are Noetherian, Nakayama's lemma
 	then shows that these local rings are fields.
 	Consequently, $X$ is reduced and zero-dimensional.
-	As $X$ is affine and of finite type over $k$, it is
+	As $X$ is affine, in particular quasi-compact and of finite type over $k$, it is
 	therefore a finite disjoint union of reduced closed
 	points, each isomorphic to $\Specof{k}$ by
 	Hilbert's Nullstellensatz.
@@ -672,15 +667,12 @@ description.
 \end{remark}
 
 \section{Diagonals and open immersions}
-
-
 The following geometric characterisation of unramifiedness
 is especially important in the construction of coarse
 moduli spaces.
 
 \begin{lemma}[Diagonal criterion for unramifiedness]
 	\label{lem:unramified-diagonal}
-	(\cite[][Tag 02GE]{stacks-project})
 	Let $f:X\to Y$ be a morphism.
 	\begin{enumerate}
 		\item If $f$ is unramified, its diagonal
