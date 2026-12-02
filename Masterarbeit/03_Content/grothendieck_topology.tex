@@ -255,11 +255,11 @@ To pass from covering families to single morphisms we need that $F$ converts dis
 \end{proof}
 
 \begin{lemma}\label{lem:coverings-vs-single-morphism}
-	Let $\tau\in\{\text{\etale}, \mathrm{fppf}, \mathrm{fpqc}\}$. A family $\{U_i\to X\}_{i\in I}$ is a $\tau$-covering if and only if $\{\coprod_iU_i\to X\}$ is a $\tau$-covering.
+	Let $\tau\in\{\text{\etale}, \mathrm{fppf}\}$. A family $\{U_i\to X\}_{i\in I}$ is a $\tau$-covering if and only if $\{\coprod_iU_i\to X\}$ is a $\tau$-covering.
 \end{lemma}
 
 \begin{proof}
-	For $\tau\ne\mathrm{fpqc}$, being \etale, resp.\ flat and locally of finite presentation is local on the source (\cite[][Tag 02GJ, 01V6, 01U4]{stacks-project}), and joint surjectivity is the same condition for both. For fpqc, flatness is local on the source. An affine open $W\subset U_{i}$ is also an affine open of $\coprod_iU_i$, so the finiteness condition of Definition \ref{def:fpqc-covering} implies the finiteness condition for $\coprod_iU_i\to X$. Conversely, an affine open $W\subset\coprod_iU_i$ is quasi-compact, hence meets only finitely many $U_i$, and $W\cap U_i$ is open and closed in $W$, hence affine. This gives the converse.
+	Being \etale, resp.\ flat and locally of finite presentation is local on the source (\cite[][Tag 02GJ, 01V6, 01U4]{stacks-project}), and joint surjectivity is the same condition for both.
 \end{proof}
 
 \begin{corollary}[Sheaves via \v{C}ech descent]\label{cor:sheaf-via-cech}
