@@ -108,7 +108,6 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 
 \begin{definition}[Fibred category and choice of pullbacks]
 	\label{def:fibred-category}
-	(\cite[][Tag 02XM and 02XN]{stacks-project})
 	A category $p:\mathcal{F}\to\mathcal{C}$ over $\mathcal{C}$ is
 	fibred if, for every morphism $f:U\to V$
 	and every $\eta\in\mathcal{F}(V)$, there exists a
@@ -125,7 +124,6 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 
 \begin{definition}[Morphisms of fibred categories]
 	\label{def:morphism-fibred-categories}
-	(\cite[][Tag 02XP]{stacks-project})
 	Let $p:\mathcal{F}\to\mathcal{C}$ and
 	$q:\mathcal{G}\to\mathcal{C}$ be fibred categories.
 	A morphism of fibred categories is a functor $H:\mathcal{F} \to \mathcal{G}$ satisfying $qH=p$ and preserving cartesian
@@ -342,7 +340,6 @@ Let $\CatC$ be a category with fibre products and $f:U\to X$ a morphism. We writ
 for the projections. In the notation of Definition~\ref{def:cech-nerve}, $\mathrm{pr}_0=d_1$ and $\mathrm{pr}_1=d_0$ on $(U/X)_1$, and $\mathrm{pr}_{01}=d_2$, $\mathrm{pr}_{12}=d_0$, $\mathrm{pr}_{02}=d_1$ on $(U/X)_2$. Moreover $\mathrm{pr}_0\circ\mathrm{pr}_{ij}=q_i$ and $\mathrm{pr}_1\circ\mathrm{pr}_{ij}=q_j$.
 
 \begin{definition}[Descent data]\label{def:classical-descent-data}
-	(\cite[][Definition~4.2]{vistoli2007notes}, for a single morphism)
 	Let $\mathcal{C}$ be a category and let $F:\mathcal{S}\to\mathcal{C}$ be a fibred category with a choice of pullbacks. Let $f:U\to X$ be a morphism in $\CatC$ and assume all fibre products exist in $\CatC$. The category of descent data along $f$, denoted $\Desc_f(F)$, is defined as follows.
 	\begin{enumerate}
 		\item An object is a pair $(\xi,\varphi)$ of an object $\xi\in F(U)$ and an isomorphism
@@ -374,7 +371,7 @@ the pseudofunctor applied to the \v{C}ech nerve. Studying descent
 asks whether the comparison
 \[
 F(X)\longrightarrow \Desc_f(F)
-\simeq \Tot F\bigl((U/X)_\bullet\bigr)
+\cong \Tot F\bigl((U/X)_\bullet\bigr)
 \]
 is an equivalence.
 

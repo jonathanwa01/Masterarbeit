@@ -46,10 +46,9 @@
 We now introduce stacks, which are the central objects of this thesis. Building on what we developed in Chapter~\ref{chap:descent-theory}, we define a stack
 as a category fibred in groupoids satisfying descent for both objects and morphisms. Under the Grothendieck construction (Proposition~\ref{prop:grothendieck-construction}), this is equivalently a groupoid-valued pseudofunctor satisfying \v{C}ech descent, i.e. a $2$-sheaf. We keep this viewpoint as motivation, while using fibred categories as the working definition.
 
-Viewing sets as discrete groupoids identifies sheaves with a special case of stacks, as explained in Remark~\ref{rem:desc-sets}. We will futhermore enrich stacks with geometric conditions to obtain Deligne-Mumford stacks and introduce inertia, preparing the setting we need in order to state and prove the Keel-Mori theorem.
+Viewing sets as discrete groupoids identifies schemes with a special case of stacks, as explained in Remark~\ref{rem:desc-sets}. We will futhermore enrich stacks with geometric conditions to obtain Deligne-Mumford stacks and introduce the inertia stack, preparing the setting we need in order to state and prove the Keel-Mori theorem.
 
 \begin{definition}[Stack]\label{def:stack}
-	(\cite[][Tag 02ZH]{stacks-project})
 	Let $(\CatC,J)$ be a site, and let
 	\[
 	p_{\mathcal{F}}:\mathcal{F}\to\CatC
@@ -72,7 +71,7 @@ Viewing sets as discrete groupoids identifies sheaves with a special case of sta
 		\varphi_{ij}:\operatorname{pr}_1^*X_i\xrightarrow{\sim}\operatorname{pr}_2^*X_j
 		\qquad\text{in }\mathcal{F}(U_i\times_U U_j),
 		\]
-		where $\pi_1:U_i\times_U U_j\to U_i$ and $\pi_2:U_i\times_U U_j\to U_j$ are the projections, and that these isomorphisms satisfy the cocycle condition on triple fibre products
+		where $\operatorname{pr}_1:U_i\times_U U_j\to U_i$ and $\operatorname{pr}_2:U_i\times_U U_j\to U_j$ are the projections, and that these isomorphisms satisfy the cocycle condition on triple fibre products
 		\[
 		U_i\times_U U_j\times_U U_k.
 		\]
@@ -111,13 +110,12 @@ Viewing sets as discrete groupoids identifies sheaves with a special case of sta
 \end{proposition}
 
 \begin{proof}
-	This follows from the Grothendieck construction, proposition \ref{prop:grothendieck-construction}.
+	This follows from the Grothendieck construction, Proposition \ref{prop:grothendieck-construction}.
 \end{proof}
 
 \section{DM Stacks}
 
 \begin{definition}[Representable morphism of stacks]
-	(\cite[][Tag 02YQ]{stacks-project})
 	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{S})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
 \end{definition}
 
@@ -131,7 +129,6 @@ Viewing sets as discrete groupoids identifies sheaves with a special case of sta
 
 
 \begin{definition}[Points of algebraic stacks]
-	(\cite[][Tag 04XE]{stacks-project})
 	Let $\mathcal{X}$ be a DM stack, $K, L$ two fields and let $p:\Specof{K}\to \mathcal{X}$, $q: \Specof{L}\to \mathcal{X}$ be a morphisms of stacks. We call $p$ and $q$ equivalent, if there exists a field $\Omega$ such that the following diagram is $2$-commutative:
 	% https://q.uiver.app/#q=WzAsNCxbMCwwLCJcXFNwZWNvZntcXE9tZWdhfSJdLFsxLDAsIlxcU3BlY29me0t9Il0sWzAsMSwiXFxTcGVjb2Z7TH0iXSxbMSwxLCJcXG1hdGhjYWx7WH0iXSxbMSwzLCJwIl0sWzIsMywicSIsMl0sWzAsMl0sWzAsMV1d
 	\[\begin{tikzcd}
@@ -211,10 +208,6 @@ Viewing sets as discrete groupoids identifies sheaves with a special case of sta
 	In particular, $q$ is an \etale\ atlas, so $[X/G]$
 	is a DM stack.
 \end{example}
-
-\begin{remark}
-	
-\end{remark}
 
 
 \begin{example}[A quotient stack of pencils of quadrics up to orthogonal action]
@@ -344,7 +337,6 @@ Viewing sets as discrete groupoids identifies sheaves with a special case of sta
 \section{Inertia Stack}
 
 \begin{definition}[Inertia stack]
-	(\cite[][Tag 036X]{stacks-project})
 	Let \(\mathcal{X}\) be a DM stack over \(S\). The inertia stack of \(\mathcal{X}\), denoted
 	\[
 	\mathcal{I}_{\mathcal{X}},

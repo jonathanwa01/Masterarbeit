@@ -70,9 +70,9 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 \begin{proof}
 	\textbf{Zariski gluing on the $\mathcal{X}$}
 	
-	The statement is Zariski local on $\mathcal{X}$: Let $\{\mathcal{X}_i \hookrightarrow \mathcal{X}\}_{i\in I}$ be a Zariski cover of $\mathcal{X}$, such that each $\mathcal{X}_i$ admits a coarse moduli space $X_i$. Then by uniqueness of the coarse moduli space, each intersecation $\mathcal{X}_i \cap \mathcal{X}_j$ admits a coarse moduli space $X_{ij}$, which are identified with open subschemes of $X_i$ and $X_j$ and hence, can be glued to an algebraic space $X$. Now by Lemma \ref{lem:coarse-moduli-space-local-on-target} $\mathcal{X} \to X$ is a coarse moduli space.
+	The statement is Zariski local on $\mathcal{X}$: Let $\{\mathcal{X}_i \hookrightarrow \mathcal{X}\}_{i\in I}$ be a Zariski cover of $\mathcal{X}$, such that each $\mathcal{X}_i$ admits a coarse moduli space $X_i$. Then by uniqueness of the coarse moduli space, each intersecation $\mathcal{X}_i \cap \mathcal{X}_j$ admits a coarse moduli space $X_{ij}$, which are identified with open subschemes of $X_i$ and $X_j$ and hence, can be glued to an algebraic space $X$. Now by Lemma \ref{lem:coarse-moduli-space-local-on-target} $\mathcal{X} \to X$ is a coarse moduli space. It hence suffy to construct the coarse moduli space Zariski locally on $\mathcal{X}$.
 	
-	\textbf{Construct covering with coarse moduli space}
+	\textbf{Construct covering with coarse moduli space locally}
 	
 	Let $x:\Specof{k} \to \mathcal{X}$ be a geometric point. By the local structure theorem of DM stacks (\ref{lem:local-structure-theorem-dm-stacks}), we can find an \etale\ neighborhood of $x$ denoted by:
 	\[
@@ -211,8 +211,7 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 	\xrightarrow{f}(\mathcal{X},x)
 	\]
 	is affine and étale and induces isomorphism on all geometric stabilizer groups, since $\mathcal{X}' \subset \mathcal{U}$.
-	
-	We now prove, that the substack $\operatorname{im}(g)$ admits a coarse moduli space.
+	By Zariski gluing on $\mathcal{X}$ we are left to prove, that the open substack $\operatorname{im}(g)$ admits a coarse moduli space.
 	Set 
 	\begin{alignat*}{4}
 		G &:= G_x
@@ -258,7 +257,6 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 	over $\mathcal{X}_1$.
 	Moreover, the projection
 	$\Specof{A_2} \to\Specof{A_1}$ is $G$-equivariant.
-	
 	By Lemma~\ref{lem:affine-quotient-finite-group},
 	we therefore obtain a coarse moduli space
 	\[
@@ -266,17 +264,8 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 	\longrightarrow
 	X_2:=\Specof{A_2^G}.
 	\]
-	
-	
-	
-	
-	
-	
-	
-	
 	Applying Lemma \ref{lem:etale-descent-finite-group-quotients} to $\Specof{A_2}\to \Specof{A_1}$ yields a commutative diagram, such that the induced morphisms $s, t: X_2 \to X_1$ are \etale\ and both left squares are 2-cartesian.
 	% https://q.uiver.app/#q=WzAsNixbMCwwLCJcXG1hdGhjYWx7WH1fMiJdLFswLDEsIlhfMiJdLFsxLDAsIlxcbWF0aGNhbHtYfV8xIl0sWzEsMSwiWF8xIl0sWzIsMCwiXFxtYXRoY2Fse1h9XzAiXSxbMiwxLCJYXzAiXSxbMCwyLCJ0X1xcbWF0aGNhbHtYfSIsMix7Im9mZnNldCI6MX1dLFswLDIsInNfXFxtYXRoY2Fse1h9IiwwLHsib2Zmc2V0IjotMX1dLFsxLDMsInQiLDIseyJvZmZzZXQiOjF9XSxbMSwzLCJzIiwwLHsib2Zmc2V0IjotMX1dLFswLDEsIlxccGlfMiIsMl0sWzIsMywiXFxwaV8xIiwyXSxbNCw1LCJcXHBpXzAiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJkYXNoZWQifX19XSxbMiw0LCJnIl0sWzMsNSwicSIsMCx7InN0eWxlIjp7ImJvZHkiOnsibmFtZSI6ImRhc2hlZCJ9fX1dLFswLDMsIiIsMCx7InN0eWxlIjp7Im5hbWUiOiJjb3JuZXItaW52ZXJzZSJ9fV1d
-	
 	\begin{equation}\label{eq:groupoid-moduli-space}
 		\begin{tikzcd}
 			{\mathcal{X}_2} & {\mathcal{X}_1} & {\mathcal{X}_0} \\
@@ -293,10 +282,10 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 			\arrow["q", dashed, from=2-2, to=2-3]
 		\end{tikzcd}
 	\end{equation}
+	We will prove, that the groupoid structure on $\mathcal{X}_2 \rightrightarrows \mathcal{X}_1$ descends to an equivalence relation of schemes $X_2 \rightrightarrows X_1$:
 	
-	Now since $X_1$ is a coarse moduli space, the diagonal $e_\mathcal{X} = \Delta: \mathcal{X}_1 \to \mathcal{X}_2$ yields the identity $e_X:X_1 \to X_2$, such that $e_X\pi_1 = e_\mathcal{X}\pi_2$. 
+	Since $X_1$ is a coarse moduli space, the diagonal $e_\mathcal{X} = \Delta: \mathcal{X}_1 \to \mathcal{X}_2$ yields the identity $e_X:X_1 \to X_2$, such that $e_X\pi_1 = e_\mathcal{X}\pi_2$. 
 	Similarily changing the factors yields a morphism $i_\mathcal{X} = (t_\mathcal{X}, s_\mathcal{X}):\mathcal{X}_2 \to \mathcal{X}_2$, which descends to the inverse morphism $i_X: X_2\to X_2$.
-	
 	For the composition morphism let $P := X_2\times_{t, X_1, s} X_2$ and $\mathcal{P} := \mathcal{X}_2 \times_{t_\mathcal{X}, \mathcal{X}_1, s_\mathcal{X}} \mathcal{X}_2$. Since the left square of \ref{eq:groupoid-moduli-space} is cartesian and by associativity of the fibre product, we optain a natural isomorphism:
 	\begin{align*}
 			\mathcal{P} &\cong \mathcal{X}_2 \times_{t_\mathcal{X}, \mathcal{X}_1, s_\mathcal{X}} \mathcal{X}_2 \\
