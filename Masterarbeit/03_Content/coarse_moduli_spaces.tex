@@ -75,16 +75,16 @@ However, in general $\mathcal{X}$ is not representable by a scheme or algebraic 
 	\]
 	be a morphism. Since $f$ is $G$-invariant, its restriction to $\Spec(A)$
 	corresponds locally on an étale cover of $Y$ to a $G$-invariant morphism of
-	affine schemes.
+	affine schemes $\Specof{A_i} \to Y$.
 	Since $Y$ is a sheaf on the \etale\ site, these local factorizations glue
 	to a unique morphism $\Spec(A^G)\to Y$ making the following diagram commute:
-	% https://q.uiver.app/#q=WzAsMyxbMCwwLCJbXFxTcGVjb2Z7QX0vR10iXSxbMSwwLCJZIl0sWzEsMSwiXFxTcGVjb2Z7QV5HfSJdLFswLDEsImYiXSxbMSwyXSxbMCwyXV0=
+	% https://q.uiver.app/#q=WzAsMyxbMCwwLCJbXFxTcGVjb2Z7QX0vR10iXSxbMSwwLCJZIl0sWzEsMSwiXFxTcGVjb2Z7QV5HfSJdLFswLDEsImYiXSxbMiwxXSxbMCwyXV0=
 	\[\begin{tikzcd}
 		{[\Specof{A}/G]} & Y \\
 		& {\Specof{A^G}}
 		\arrow["f", from=1-1, to=1-2]
 		\arrow[from=1-1, to=2-2]
-		\arrow[from=1-2, to=2-2]
+		\arrow[from=2-2, to=1-2]
 	\end{tikzcd}\]
 	
 	Thus $\pi : [\Spec(A)/G]\to \Spec(A^G)$ satisfies the universal property of a
