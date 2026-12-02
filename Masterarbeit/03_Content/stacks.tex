@@ -155,14 +155,10 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 
 \begin{example}[Quotients by finite groups]
 	\label{ex:finite-group-quotient-dm}
-	Let $S$ be a scheme, let $G$ be a finite group, and let
-	$X$ be an $S$-scheme with a right action of the constant
-	group scheme
-	\[
-	G_S=\coprod_{g\in G}S.
-	\]
+	(\cite[][Example 2.25]{gomez1999algebraicstacks})
+	Let $G$ be a finite \etale\ group scheme over $k$, and let $X$ be a $k$-scheme with a right action of $G$. For a $k$-scheme $T$ write $G_T:=G\times_k T$.
 	The quotient stack $[X/G]$ is defined as follows:
-	For an $S$-scheme $T$, an object of $[X/G](T)$ is a pair
+	For a $k$-scheme $T$, an object of $[X/G](T)$ is a pair
 	$(P,u)$ consisting of a right $G_T$-torsor
 	\[
 	P\longrightarrow T
@@ -190,7 +186,7 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 	q:X\longrightarrow[X/G],
 	\]
 	sending a morphism $x:T\to X$ to the trivial torsor
-	$T\times_S G_S$ with equivariant map
+	$T\times_k G$ with equivariant map
 	$(t,g)\mapsto x(t)\cdot g$.
 	For any morphism $T\to[X/G]$ corresponding to $(P,u)$ (via $2$-Yoneda),
 	there is a $2$-cartesian diagram
@@ -202,8 +198,8 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 		& {[X/G]}.
 	\end{tikzcd}
 	\]
-	Since $G_S$ is finite \etale\ over $S$, the torsor
-	$P\to T$ is finite \etale\ and surjective.
+	The torsor $P\to T$ is fppf-locally isomorphic to $G_T\to T$, which is finite
+	\etale\ and surjective, and these properties descend along fppf coverings.
 	Thus $q$ is representable, finite \etale, and surjective.
 	In particular, $q$ is an \etale\ atlas, so $[X/G]$
 	is a DM stack.
