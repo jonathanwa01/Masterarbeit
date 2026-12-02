@@ -63,7 +63,6 @@ We now deduce from fppf descent for quasi-coherent sheaves that every scheme def
 	\mathcal O_{U\times_T U}
 	\]
 	be the canonical composite.
-	
 	Since $p\circ \mathrm{pr}_0=p\circ \mathrm{pr}_1$, the definition of the
 	canonical descent isomorphism gives
 	\[
@@ -181,6 +180,31 @@ We now deduce from fppf descent for quasi-coherent sheaves that every scheme def
 	Finally, every section pulled back from $T$ satisfies
 	$\mathrm{pr}_0^*p^*t=\mathrm{pr}_1^*p^*t$, since $p\circ \mathrm{pr}_0=p\circ \mathrm{pr}_1$.
 	Therefore the asserted diagram is an equalizer of rings.
+	
+	The identifications are visualized as follows:
+	% https://q.uiver.app/#q=WzAsMTMsWzIsMCwiXFxtYXRoY2Fse099X1QiXSxbMywwLCJcXG1hdGhjYWx7T31fVCJdLFsyLDEsInBeKlxcbWF0aGNhbHtPfV9UIl0sWzMsMSwicF4qXFxtYXRoY2Fse099X1QiXSxbMiwyLCJcXG1hdGhybXtwcn1fMF4qcF4qXFxtYXRoY2Fse099X1QiXSxbMywyLCJcXG1hdGhybXtwcn1fMV4qcF4qXFxtYXRoY2Fse099X1QiXSxbMCwxLCJcXEdhbW1hKFUsIFxcbWF0aGNhbHtPfV9VKVxcbmkgcyJdLFswLDAsIlxcR2FtbWEoVCwgXFxtYXRoY2Fse099X1QpXFxuaSB0Il0sWzAsMiwiXFxHYW1tYShVXFx0aW1lc19UIFUsIFxcbWF0aGNhbHtPfV97VVxcdGltZXNfVCBVfSlcXG5pXFxtYXRocm17cHJ9XzBeKnM9XFxtYXRocm17cHJ9XzFeKnMiXSxbNCwxLCJcXG1hdGhjYWx7T31fVSJdLFsxLDEsIlxcbWF0aGNhbHtPfV9VIl0sWzEsMiwiXFxtYXRoY2Fse099X3tVXFx0aW1lcyBVfSJdLFs0LDIsIlxcbWF0aGNhbHtPfV97VVxcdGltZXMgVX0iXSxbMCwxLCJhIl0sWzIsMywiYiIsMl0sWzAsMl0sWzEsM10sWzIsNF0sWzMsNV0sWzQsNSwiXFxtYXRocm17Y2FufV97XFxtYXRoY2Fse099X1R9IiwyXSxbNyw2LCJwXioiXSxbNiw4LCIiLDAseyJvZmZzZXQiOi0xfV0sWzYsOCwiIiwwLHsib2Zmc2V0IjoxfV0sWzMsOSwiXFx2YXJlcHNpbG9uIl0sWzEwLDIsIlxcdmFyZXBzaWxvbl57LTF9Il0sWzYsMTAsIiIsMix7InN0eWxlIjp7ImJvZHkiOnsibmFtZSI6InNxdWlnZ2x5In0sImhlYWQiOnsibmFtZSI6Im5vbmUifX19XSxbNywwLCIiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJzcXVpZ2dseSJ9LCJoZWFkIjp7Im5hbWUiOiJub25lIn19fV0sWzExLDQsIlxcY29uZyJdLFs1LDEyLCJcXGNvbmciXSxbOCwxMSwiIiwwLHsic3R5bGUiOnsiYm9keSI6eyJuYW1lIjoic3F1aWdnbHkifSwiaGVhZCI6eyJuYW1lIjoibm9uZSJ9fX1dXQ==
+	\[\begin{tikzcd}
+		{\Gamma(T, \mathcal{O}_T)\ni t} && {\mathcal{O}_T} & {\mathcal{O}_T} & \\
+		{\Gamma(U, \mathcal{O}_U)\ni s} & {\mathcal{O}_U} & {p^*\mathcal{O}_T} & {p^*\mathcal{O}_T} & {\mathcal{O}_U} \\
+		{\Gamma(U\times_T U, \mathcal{O}_{U\times_T U})\ni\mathrm{pr}_0^*s=\mathrm{pr}_1^*s} & {\mathcal{O}_{U\times U}} & {\mathrm{pr}_0^*p^*\mathcal{O}_T} & {\mathrm{pr}_1^*p^*\mathcal{O}_T} & {\mathcal{O}_{U\times U}}
+		\arrow[squiggly, no head, from=1-1, to=1-3]
+		\arrow["{p^*}", from=1-1, to=2-1]
+		\arrow["a", from=1-3, to=1-4]
+		\arrow[from=1-3, to=2-3]
+		\arrow[from=1-4, to=2-4]
+		\arrow[squiggly, no head, from=2-1, to=2-2]
+		\arrow[shift left, from=2-1, to=3-1]
+		\arrow[shift right, from=2-1, to=3-1]
+		\arrow["{\varepsilon^{-1}}", from=2-2, to=2-3]
+		\arrow["b"', from=2-3, to=2-4]
+		\arrow[from=2-3, to=3-3]
+		\arrow["\varepsilon", from=2-4, to=2-5]
+		\arrow[from=2-4, to=3-4]
+		\arrow[squiggly, no head, from=3-1, to=3-2]
+		\arrow["\cong", from=3-2, to=3-3]
+		\arrow["{\mathrm{can}_{\mathcal{O}_T}}"', from=3-3, to=3-4]
+		\arrow["\cong", from=3-4, to=3-5]
+	\end{tikzcd}\]
 \end{proof}
 
 \begin{lemma}\label{lem:representable-affine-target}
