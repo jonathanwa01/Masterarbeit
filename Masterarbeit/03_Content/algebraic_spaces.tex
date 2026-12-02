@@ -20,7 +20,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 \end{remark}
 
 \begin{definition}[Algebraic Space]
-	An algebraic space $X$ is a sheaf $X:\SchOver{S} \to \Set$ in the fppf-topology, such that there exists a scheme $U$ and an \etale\ surjection $U\to X$ representable by schemes.
+	An algebraic space $X$ is a sheaf $X:\SchOver{k} \to \Set$ in the fppf-topology, such that there exists a scheme $U$ and an \etale\ surjection $U\to X$ representable by schemes.
 \end{definition}
 
 \begin{remark}
@@ -185,7 +185,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	Let $U$ be a scheme and let
 	% https://q.uiver.app/#q=WzAsMixbMCwwLCJSIl0sWzEsMCwiVVxcdGltZXNfUyBVIl0sWzAsMSwidCIsMix7Im9mZnNldCI6MX1dLFswLDEsInMiLDAseyJvZmZzZXQiOi0xfV1d
 	\[\begin{tikzcd}
-		R & {U\times_S U}
+		R & {U\times_k U}
 		\arrow["t"', shift right, from=1-1, to=1-2]
 		\arrow["s", shift left, from=1-1, to=1-2]
 	\end{tikzcd}\]
@@ -221,7 +221,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	\[
 	s\circ h_i=f|_{T_i},\qquad t\circ h_i=g|_{T_i}.
 	\]
-	On overlaps, the restrictions of $h_i$ and $h_j$ have the same images under $(s,t):R\to U\times_SU$. Since $(s,t)$ is a monomorphism, they are equal. Because $R$ is representable, it is a sheaf, so the $h_i$ glue uniquely to a morphism $h:T\to R$ with
+	On overlaps, the restrictions of $h_i$ and $h_j$ have the same images under $(s,t):R\to U\times_k U$. Since $(s,t)$ is a monomorphism, they are equal. Because $R$ is representable, it is a sheaf, so the $h_i$ glue uniquely to a morphism $h:T\to R$ with
 	\[
 	s\circ h=f,\qquad t\circ h=g.
 	\]
@@ -231,7 +231,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	\[
 	s\circ h=s\circ h',\qquad t\circ h=t\circ h'.
 	\]
-	Since $(s,t):R\to U\times_SU$ is a monomorphism, it follows that $h=h'$. Thus $\varphi(T)$ is injective.
+	Since $(s,t):R\to U\times_k U$ is a monomorphism, it follows that $h=h'$. Thus $\varphi(T)$ is injective.
 	
 	Hence $\varphi$ is an isomorphism of sheaves.
 \end{proof}

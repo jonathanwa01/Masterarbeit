@@ -116,11 +116,11 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 \section{DM Stacks}
 
 \begin{definition}[Representable morphism of stacks]
-	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{S})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
+	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{k})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
 \end{definition}
 
 \begin{definition}[Delign-Mumford stack]
-	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{S})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
+	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{k})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
 	\[
 		\Delta_\mathcal{X}:\mathcal{X} \to \mathcal{X}\times\mathcal{X}
 	\]
@@ -330,13 +330,13 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 \section{Inertia Stack}
 
 \begin{definition}[Inertia stack]
-	Let \(\mathcal{X}\) be a DM stack over \(S\). The inertia stack of \(\mathcal{X}\), denoted
+	Let \(\mathcal{X}\) be a DM stack over \(k\). The inertia stack of \(\mathcal{X}\), denoted
 	\[
 	\mathcal{I}_{\mathcal{X}},
 	\]
-	is the stack over \((\SchOver{S})_{\mathrm{fppf}}\) defined as follows:
+	is the stack over \((\SchOver{k})_{\mathrm{fppf}}\) defined as follows:
 	
-	For every scheme $U$ over $S$, the groupoid \(I_{\mathcal{X}}(U)\) has
+	For every scheme $U$ over $k$, the groupoid \(I_{\mathcal{X}}(U)\) has
 	\begin{enumerate}
 		\item objects given by pairs \((x,\alpha)\), where
 		\[
