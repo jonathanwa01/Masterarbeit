@@ -56,7 +56,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 \end{proposition}
 
 \begin{proof}
-	Every open immersion is \etale\ and by \ref{lem:etale-consequences} every \etale\ morphism is fppf.
+	Every open immersion is \etale\ and by Lemma \ref{lem:etale-consequences} every \etale\ morphism is fppf.
 \end{proof}
 
 \begin{lemma}[Refinement by affine schemes]\label{prop:affine-refinement-standard-topologies}
@@ -93,12 +93,9 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 	\[
 	\{X_i\times_Y\Specof{k}\to\Specof{k}\}_i.
 	\]
-	Since the family is jointly surjective, one
-	member is nonempty.
-	By Corollary % TODO: FIX REFERENCE \ref{cor:etale-over-alg-closed},
-	its structure morphism admits a section.
-	Composing this section with the projection
-	to $X_i$ gives the required lift.
+	Since the family is jointly surjective, there exists an $i\in I$ such that $X_i \times_Y \Specof{k}$ is not empty.
+	By Corollary \ref{lem:etale-over-field} this morphism admits a section.
+	Composing this section with the projection to $X_i$ gives the required lift.
 \end{proof}
 
 \begin{remark}
@@ -194,7 +191,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 			\arrow["{\mathrm{pr}_1^*}"', shift right, from=1-2, to=1-3]
 		\end{tikzcd}
 	\end{equation}
-	is an equalizer diagram, where $\mathrm{pr}_0:U_i\times_XU_j\to U_i$ and $\mathrm{pr}_1:U_i\times_XU_j\to U_j$ are the projections. We say $F$ is \emph{separated for $\mathcal{U}$} if the first map is injective. $F$ is a \emph{sheaf} if it satisfies the sheaf condition for every covering of the site. We write $\Sh{\CatC,\tau}\subset\PshC$ for the full subcategory of sheaves.
+	is an equalizer diagram, where $\mathrm{pr}_0:U_i\times_XU_j\to U_i$ and $\mathrm{pr}_1:U_i\times_XU_j\to U_j$ are the projections. $F$ is a sheaf if it satisfies the sheaf condition for every covering of the site. We write $\Sh{\CatC,\tau}\subset\PshC$ for the full subcategory of sheaves.
 \end{definition}
 
 \begin{definition}[\v{C}ech descent]\label{def:cech-descent}
