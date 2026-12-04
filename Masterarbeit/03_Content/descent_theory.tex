@@ -4,9 +4,9 @@ In Chapter~\ref{chap:grothendieck-topologies} we formulated the sheaf condition 
 \[
 F(X)\xrightarrow{\ \sim\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
 \]
-and by Lemma~\ref{lem:tot-cosimplicial-set} only the truncation $\Delta_{\le 1}$ of the indexing category matters, since $\Set$ is a $1$ category and all higher coherence are automatic. Hence, the condition becomes an equalizer condition on $U$ and $U\times_XU$. In this chapter $F$ takes values in categories and groupoids, the main examples being quasi-coherent sheaves and modules. Two things change. First, pullbacks compose only up to canonical isomorphism, so $F$ is a \emph{pseudofunctor} rather than a functor.
-Second, compatibility of local data is no longer an equality on $U\times_XU$ but a specified isomorphism, which in turn has to satisfy a cocycle condition on $U\times_XU\times_XU$.
-These changes reflect the $2$-categorical nature of \Cat\ and \Grpd.
+and by Lemma~\ref{lem:tot-cosimplicial-set} only the truncation $\Delta_{\le 1}$ of the indexing category matters, since $\Set$ is a $1$ category and all higher coherence are satisfied automatically. Hence, the condition becomes an equalizer condition on $U$ and $U\times_XU$. In this chapter $F$ takes values in categories and groupoids, the main examples being quasi-coherent sheaves and modules. Two things change. First, pullbacks compose only up to canonical isomorphism, so $F$ is a \emph{pseudofunctor} rather than a functor.
+Second, compatibility of local data is no longer an equality on $U\times_XU$ but a specified isomorphism, which in fact has to satisfy a cocycle condition on $U\times_XU\times_XU$.
+These changes reflect the $2$-categorical nature of \Grpd.
 
 We take this explicit description, an object over $U$, an isomorphism over $U\times_XU$ and a cocycle condition over $U\times_XU\times_XU$, as the definition of the descent category (Definition~\ref{def:classical-descent-data}). It is the description used in all computations below. Its conceptual meaning however is the $2$-categorical analogue of the limit
 \[
@@ -62,7 +62,7 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 	a\circ c=b.
 	\]
 	Thus the diagram
-	% https://q.uiver.app/#q=WzAsNixbMCwwLCJcXHpldGEiXSxbMSwxLCJcXHhpIl0sWzIsMCwiXFxldGEiXSxbMSwzLCJVIl0sWzAsMiwicChcXHpldGEpIl0sWzIsMiwiViJdLFswLDEsImMiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJkYXNoZWQifX19XSxbMCwyLCJiIl0sWzEsMiwiYSIsMl0sWzAsNCwiIiwyLHsic3R5bGUiOnsiYm9keSI6eyJuYW1lIjoic3F1aWdnbHkifX19XSxbMiw1LCIiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJzcXVpZ2dseSJ9fX1dLFs0LDUsInAoYikiLDAseyJsYWJlbF9wb3NpdGlvbiI6NzB9XSxbNCwzLCJoIiwyXSxbMyw1LCJmIiwyXSxbMSwzXV0=
+	% https://q.uiver.app/#q=WzAsNixbMCwwLCJcXHpldGEiXSxbMSwxLCJcXHhpIl0sWzIsMCwiXFxldGEiXSxbMSwzLCJVIl0sWzAsMiwicChcXHpldGEpIl0sWzIsMiwiViJdLFswLDEsImMiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJkYXNoZWQifX19XSxbMCwyLCJiIl0sWzEsMiwiYSIsMl0sWzAsNCwiIiwyLHsic3R5bGUiOnsiYm9keSI6eyJuYW1lIjoic3F1aWdnbHkifX19XSxbMiw1LCIiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJzcXVpZ2dseSJ9fX1dLFs0LDUsInAoYikiLDAseyJsYWJlbF9wb3NpdGlvbiI6NzB9XSxbNCwzLCJoIiwyXSxbMyw1LCJmIiwyXSxbMSwzLCIiLDAseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJzcXVpZ2dseSJ9fX1dXQ==
 	\[\begin{tikzcd}
 		\zeta && \eta \\
 		& \xi \\
@@ -73,7 +73,7 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 		\arrow[squiggly, from=1-1, to=3-1]
 		\arrow[squiggly, from=1-3, to=3-3]
 		\arrow["a"', from=2-2, to=1-3]
-		\arrow[from=2-2, to=4-2]
+		\arrow[squiggly, from=2-2, to=4-2]
 		\arrow["{p(b)}"{pos=0.7}, from=3-1, to=3-3]
 		\arrow["h"', from=3-1, to=4-2]
 		\arrow["f"', from=4-2, to=3-3]
@@ -86,7 +86,7 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 
 \begin{proposition}[Basic properties of cartesian morphisms]
 	\label{prop:cartesian-properties}
-	\cite[][02XJ]{stacks-project}
+	(\cite[][02XJ]{stacks-project})
 	Let $p:\mathcal{F}\to\mathcal{C}$ be a category over
 	$\mathcal{C}$.
 	\begin{enumerate}
@@ -344,7 +344,7 @@ for the projections. In the notation of Definition~\ref{def:cech-nerve}, $\mathr
 	\begin{enumerate}
 		\item An object is a pair $(\xi,\varphi)$ of an object $\xi\in F(U)$ and an isomorphism
 		\[
-		\varphi:\mathrm{pr}_0^*\xi\xrightarrow{\ \sim\ }\mathrm{pr}_1^*\xi\qquad\text{in }F(U\times_XU)
+		\varphi:\mathrm{pr}_0^*\xi\xrightarrow{\ \cong\ }\mathrm{pr}_1^*\xi\qquad\text{in }F(U\times_XU)
 		\]
 		satisfying the cocycle condition
 		\[
@@ -378,7 +378,7 @@ is an equivalence.
 \begin{definition}[Canonical descent data]\label{con:pullback-to-descent}
 	In the situation of Definition~\ref{def:classical-descent-data}, let $\zeta\in F(X)$. Since $f\circ\mathrm{pr}_0=f\circ\mathrm{pr}_1$, the coherence isomorphisms give an isomorphism
 	\[
-	\mathrm{can}_\zeta:=\alpha_{\mathrm{pr}_1,f}(\zeta)^{-1}\circ\alpha_{\mathrm{pr}_0,f}(\zeta):\ \mathrm{pr}_0^*f^*\zeta\xrightarrow{\ \sim\ }(f\mathrm{pr}_0)^*\zeta=(f\mathrm{pr}_1)^*\zeta\xrightarrow{\ \sim\ }\mathrm{pr}_1^*f^*\zeta,
+	\mathrm{can}_\zeta:=\alpha_{\mathrm{pr}_1,f}(\zeta)^{-1}\circ\alpha_{\mathrm{pr}_0,f}(\zeta):\ \mathrm{pr}_0^*f^*\zeta\xrightarrow{\ \cong\ }(f\mathrm{pr}_0)^*\zeta=(f\mathrm{pr}_1)^*\zeta\xrightarrow{\ \cong\ }\mathrm{pr}_1^*f^*\zeta,
 	\]
 	where we denote by $\alpha_{g,f}: g^*f^* \xrightarrow{\simeq} (fg)^*$ the comparison isomorphism.
 	The pair $(f^*\zeta,\mathrm{can}_\zeta)$ is an object of $\Desc_f(F)$, and $\zeta\mapsto(f^*\zeta,\mathrm{can}_\zeta)$, $b\mapsto f^*b$, defines a functor, which by abuse of notation we denote
@@ -514,7 +514,7 @@ The homotopical input is the following standard fact: An augmented cosimplicial 
 	\[
 	S\otimes_R\bigl(S^{\otimes_R(n+1)}\otimes_RM\bigr)\cong S'^{\otimes_S(n+1)}\otimes_S(S\otimes_RM),
 	\]
-	natural in $[n]$ and compatible with the augmentations. So $S\otimes_RC^\bullet(M)$ is the augmented Amitsur complex of $S\otimes_RM$ for $S\to S'$. The multiplication $\mu:S\otimes_RS\to S$ is a retraction of $S\to S'$ as $S$-algebras, so $S\otimes_RC^\bullet(M)$ is exact by Lemma~\ref{lem:amitsur-split}. In particular $H^i(S\otimes_R C^\bullet(M)) = 0$. Since $S$ is flat over $R$, $H^i(S\otimes_RC^\bullet(M))=S\otimes_RH^i(C^\bullet(M))$, and since $S$ is faithfully flat, $S\otimes_RH^i(C^\bullet(M))=0$ implies $H^i(C^\bullet(M))=0$ (\cite[][Tag 00HP]{stacks-project}), i.e. $C^\bullet(M)$ is exact. The last claim is exactness in degrees $-1$ and $0$.
+	natural in $[n]$ and compatible with the augmentations. So $S\otimes_RC^\bullet(M)$ is the augmented Amitsur complex of $S\otimes_RM$ for $S\to S'$. The multiplication $\mu:S\otimes_RS\to S$ is a retraction of $S\to S'$ as $S$-algebras, so $S\otimes_RC^\bullet(M)$ is exact by Lemma~\ref{lem:amitsur-split}. In particular $H^i(S\otimes_R C^\bullet(M)) = 0$. Since $S$ is flat over $R$, $S\otimes_RH^i(C^\bullet(M))=H^i(S\otimes_RC^\bullet(M))$, and since $S$ is faithfully flat, $S\otimes_RH^i(C^\bullet(M))=0$ implies $H^i(C^\bullet(M))=0$, i.e. $C^\bullet(M)$ is exact. The last claim is exactness in degrees $-1$ and $0$.
 \end{proof}
 
 \begin{remark}[Homotopical meaning]\label{rem:amitsur-homotopical}
@@ -531,7 +531,7 @@ Let $R\to S$ be a ring map and $f:U=\Specof{S}\to X=\Specof{R}$. We apply Defini
 \]
 Here $U\times_XU=\Specof{S\otimes_RS}$, and $\mathrm{pr}_0=d_1$, $\mathrm{pr}_1=d_0$ correspond to the ring maps $d^1(s)=s\otimes1$ and $d^0(s)=1\otimes s$. Hence $\mathrm{pr}_0^*N=N\otimes_RS$ and $\mathrm{pr}_1^*N=S\otimes_RN$ for an $S$-module $N$, and an object of $\Desc(S/R)$ is a pair $(N,\varphi)$ of an $S$-module $N$ and an $S\otimes_RS$-linear isomorphism
 \[
-\varphi:N\otimes_RS\xrightarrow{\ \sim\ }S\otimes_RN\qquad\text{with}\qquad\varphi_{02}=\varphi_{12}\circ\varphi_{01}.
+\varphi:N\otimes_RS\xrightarrow{\ \cong\ }S\otimes_RN\qquad\text{with}\qquad\varphi_{02}=\varphi_{12}\circ\varphi_{01}.
 \]
 Here $\varphi_{01}=\varphi\otimes\mathrm{id}_S$, $\varphi_{12}=\mathrm{id}_S\otimes\varphi$, and $\varphi_{02}$ is the base change of $\varphi$ along $d^1:S\otimes_RS\to S^{\otimes_R3}$, $s\otimes t\mapsto s\otimes1\otimes t$, since $\mathrm{pr}_{01},\mathrm{pr}_{12},\mathrm{pr}_{02}$ correspond to $d^2,d^0,d^1$. Morphisms are $S$-linear maps $a:N\to N'$ with $\varphi'\circ(a\otimes\mathrm{id}_S)=(\mathrm{id}_S\otimes a)\circ\varphi$. This is exactly \cite[][Definition~35.3.1, Tag 023F]{stacks-project}. For an $R$-module $M$, the canonical descent datum of Definition~\ref{con:pullback-to-descent} is
 \begin{align*}
@@ -627,10 +627,12 @@ is an equalizer. To keep the formulas readable we use the following convention: 
 	\[
 	f^*:\QCoh(X)\longrightarrow\Desc(U/X),\qquad\mathcal{F}\longmapsto(f^*\mathcal{F},\mathrm{can}),
 	\]
-	of Definition~\ref{con:pullback-to-descent}
-	is an equivalence of categories.
+	of Definition~\ref{con:pullback-to-descent} is fully faithful.
 \end{theorem}
 
+\begin{remark}
+	In fact, this morphism is an equivalence of categories. However, we only invoke the fully faithfulness so we skip the heavy computation.
+\end{remark}
 
 \begin{proof}
 	By Lemma~\ref{lem:qcoh-descent-affine}, the assertion
@@ -678,243 +680,6 @@ is an equalizer. To keep the formulas readable we use the following convention: 
 	Hence $a=f^*b$, proving full faithfulness.
 	
 	For arbitrary $X$, the statement is Zariski local on $X$, so we apply the argument over an affine cover and the resulting morphisms agree on overlaps by uniqueness. Hence, they glue to a unique morphism, proving that $f^*$ is fully faithful.
-	
-	\emph{Effectivity over an affine base.}
-	Suppose again that $X$ is affine, and let
-	$(\mathcal{E},\varphi)\in\Desc(U/X)$.
-	Restricting $\mathcal{E}$ to $V$ along $g$ gives a descent datum along $p$. Again by Lemma~\ref{lem:qcoh-descent-affine}, there exist
-	$\mathcal{F}\in\QCoh(X)$ and an isomorphism
-	\[
-	\alpha:p^*\mathcal{F}\xrightarrow{\cong}g^*\mathcal{E}
-	\]
-	compatible with descent.
-	
-	Let $T\subseteq U$ be affine, and write
-	\[
-	q_0:T\times_X V\to T,
-	\qquad
-	q_1:T\times_X V\to V
-	\]
-	for the projections.
-	Pulling back $\alpha$ along $q_1$ gives an isomorphism 
-	\[
-		q_1^*\alpha: q_1^*p^*\mathcal{F}\xrightarrow{\cong} q_1^*g^*\mathcal{E}.
-	\]
-	Considering the following commutative diagram
-	% https://q.uiver.app/#q=WzAsNCxbMCwwLCJUXFx0aW1lc19YViJdLFswLDEsIlYiXSxbMSwxLCJYIl0sWzEsMCwiVCJdLFswLDEsInFfMiIsMl0sWzEsMiwicCIsMl0sWzAsMywicV8xIl0sWzMsMiwiZnxfVCJdXQ==
-	\[\begin{tikzcd}
-		{T\times_XV} & T \\
-		V & X
-		\arrow["{q_0}", from=1-1, to=1-2]
-		\arrow["{q_1}"', from=1-1, to=2-1]
-		\arrow["{f|_T}", from=1-2, to=2-2]
-		\arrow["p"', from=2-1, to=2-2]
-	\end{tikzcd}\]
-	yields $q_1^*p^*\mathcal{F} \cong q_0^*f|_T^*\mathcal{F} = q_0^*((f^*\mathcal{F})|_T)$.
-	Now consider $\varphi: \operatorname{pr}_0^*\mathcal{E} \xrightarrow{\cong}\operatorname{pr}_1^*\mathcal{E}$ and let
-	$h = (j\circ q_0, g\circ q_1): T\times_X V \to U\times_X U$, where $j: T\hookrightarrow U$ is the inclusion. This is well-defined, since after post composition with $f$ they agree by construction. Write $\operatorname{pr}_i: U\times_X U \to U$ for the two projections. By definition we have $\operatorname{pr}_0h = jq_0$ and $\operatorname{pr}_1h=gq_1$ and hence pulling back $\varphi$ along $h$ yields
-	\begin{align*}
-		q_0^*(\mathcal{E}|_T) &= q_0^*(j^*\mathcal{E}) \cong (jq_0)^*\mathcal{E} = (\operatorname{pr}_0h)^*\mathcal{E} \\
-		&\cong h^*\operatorname{pr}_0^*\mathcal{E} \xrightarrow{h^*\varphi} h^*\operatorname{pr}_1^*\mathcal{E} \cong (\operatorname{pr}_1h)^*\mathcal{E} \\
-		&= (gq_1)^*\mathcal{E} \cong q_1^*g^*\mathcal{E}
-	\end{align*}
-	
-	Hence, combining this with the previous calculation results in
-	\begin{align*}
-		q_0^*((f^*\mathcal{F})|_T) &\cong q_1^*p^*\mathcal{F} \xrightarrow{q_1^*\alpha} q_1^*g^*\mathcal{E} \\
-		&\cong h^*\operatorname{pr}_1^*\mathcal{E} \xrightarrow{h^*\varphi^{-1}} h^*\operatorname{pr}_0^*\mathcal{E} \cong q_0^*(\mathcal{E}|_T). 
-	\end{align*}
-
-	The cocycle condition for $\varphi$ and compatibility
-	of $\alpha$ with descent imply that this isomorphism
-	respects the canonical descent data along $q$. Now $T$ and $T\times_X V$ is affine, so full faithfulness in
-	Lemma~\ref{lem:qcoh-descent-affine} gives
-	a unique isomorphism
-	\[
-	\beta_T:(f^*\mathcal{F})|_T
-	\xrightarrow{\sim}\mathcal{E}|_T.
-	\]
-	Checking on affine open subsets, these isomorphisms agree on overlaps by uniqueness, so they glue to
-	\[
-	\beta:f^*\mathcal{F}\xrightarrow{\sim}\mathcal{E}.
-	\]
-
-	
-	
-	
-	We are left to check, that $\beta$ is compatible with the descent data $\varphi$, which means precisely that the diagram
-	% https://q.uiver.app/#q=WzAsNCxbMCwwLCJcXG1hdGhybXtwcn1fMF4qZl4qXFxtYXRoY2Fse0Z9Il0sWzAsMSwiXHRcXG1hdGhybXtwcn1fMF4qXFxtYXRoY2FsIEUiXSxbMSwwLCJcXG1hdGhybXtwcn1fMV4qZl4qXFxtYXRoY2FsIEYiXSxbMSwxLCJcXG1hdGhybXtwcn1fMV4qXFxtYXRoY2FsIEUiXSxbMCwyLCJcXG1hdGhybXtjYW59X3tcXG1hdGhjYWwgRn0iXSxbMCwxLCJcXG1hdGhybXtwcn1fMF4qXFxiZXRhIiwyXSxbMiwzLCJcXG1hdGhybXtwcn1fMV4qXFxiZXRhIl0sWzEsMywiXFx2YXJwaGkiLDJdXQ==
-	\[\begin{tikzcd}
-		{\mathrm{pr}_0^*f^*\mathcal{F}} & {\mathrm{pr}_1^*f^*\mathcal{F}} \\
-		{	\mathrm{pr}_0^*\mathcal{E}} & {\mathrm{pr}_1^*\mathcal{E}}
-		\arrow["{\mathrm{can}_{\mathcal{F}}}", from=1-1, to=1-2]
-		\arrow["{\mathrm{pr}_0^*\beta}"', from=1-1, to=2-1]
-		\arrow["{\mathrm{pr}_1^*\beta}", from=1-2, to=2-2]
-		\arrow["\varphi"', from=2-1, to=2-2]
-	\end{tikzcd}\]
-	commutes. Here $\mathrm{can}_{\mathcal{F}}$ is the canonical descent isomorphism of Definition~\ref{con:pullback-to-descent}. Write $Y:= U\times_X U$, with projections $\mathrm{pr}_0,\mathrm{pr}_1:Y\to U$.
-	
-
-	Claim:
-	It suffices to check the compatibility equality after
-	pullback along the fppf cover
-	\[
-	\operatorname{pr}_{01}:Z=(U\times_X U)\times_X V\longrightarrow U\times_X U.
-	\]
-	\begin{proof}[Proof of the claim]
-		Indeed, let $a = \varphi\circ \operatorname{pr}_0^*\beta, b = \operatorname{pr}_1^*\beta \circ \mathrm{can}_\mathcal{F}$
-		and suppose $\pi^*a=\pi^*b$.
-		For any $y\in U\times_X U$, choose $z\in Z$ above $y$.
-		The local homomorphism
-		\[
-		\mathcal{O}_{U\times_X U,y}\longrightarrow\mathcal{O}_{Z,z}
-		\]
-		is flat, hence faithfully flat, see
-		\cite[][Tag 00HR]{stacks-project}.
-		Thus equality of the stalk maps implies
-		$a_y=b_y$.
-		Since this holds at every point, $a=b$.
-	\end{proof}
-	
-	
-	
-	We will glue the local construction of $\beta_T$ to the global cocycle condition on $U\times_X V$.
-	
-	Write projections as $\operatorname{pr}_0:U\times_X V\to U$ and
-	$\operatorname{pr}_1:U\times_X V\to V$, and write
-	\[
-	h:=(\operatorname{pr}_0,g\circ\operatorname{pr}_1):
-	U\times_X V\longrightarrow U\times_X U.
-	\]
-	Under the canonical identifications of pullbacks,
-	consider the isomorphism
-	\[
-	\delta:=h^*\varphi^{-1}\circ\operatorname{pr}_1^*\alpha:
-	\operatorname{pr}_1^*p^*\mathcal{F}
-	\xrightarrow{\sim}
-	\operatorname{pr}_0^*\mathcal{E}.
-	\]
-	Since $p\circ\operatorname{pr}_1
-	=f\circ\operatorname{pr}_0$, we identify its source
-	canonically with $\operatorname{pr}_0^*f^*\mathcal{F}$.
-	
-	By construction, the pullback of each $\beta_T$ to
-	$T\times_X V$ is the restriction of $\delta$.
-	Since these opens cover $W$, the glued isomorphism
-	$\beta$ satisfies
-	\begin{align}\label{eq:identity-for-beta}
-		\operatorname{pr}_0^*\beta
-		=
-		h^*\varphi^{-1}\circ\operatorname{pr}_1^*\alpha,
-	\end{align}
-	under the canonical identifications above.
-	
-	Write $\alpha_0 = \operatorname{pr}_{0}, \alpha_1 = \operatorname{pr}_{1}, \alpha_2 =g\circ \operatorname{pr}_{2}$ for the three projections
-	
-	% https://q.uiver.app/#q=WzAsMixbMywwLCJVXFx0aW1lc19YVVxcdGltZXNfWCBVIl0sWzAsMCwiVVxcdGltZXNfWFVcXHRpbWVzX1ggViJdLFsxLDAsIihcXG9wZXJhdG9ybmFtZXtwcn1fezEyfSwgXFxvcGVyYXRvcm5hbWV7cHJ9X3swMn0sIGdcXGNpcmNcXG9wZXJhdG9ybmFtZXtwcn1fezAxfSkiLDJdXQ==
-	\[\begin{tikzcd}
-		{U\times_XU\times_X V} &&& {U\times_XU\times_X U}
-		\arrow["{(\operatorname{pr}_{12}, \operatorname{pr}_{02}, g\circ\operatorname{pr}_{01})}"', from=1-1, to=1-4]
-	\end{tikzcd}\]
-	and put $Z:=U\times_X U\times_X V$.
-	Set
-	\[
-	\varphi_{ij}:=(\alpha_i,\alpha_j)^*\varphi:
-	\alpha_i^*\mathcal{E}\xrightarrow{\sim}\alpha_j^*\mathcal{E}.
-	\]
-	Pulling back the cocycle condition for $\varphi$ along
-	$(\alpha_0,\alpha_1,\alpha_2)$ gives
-	\[
-	\varphi_{02}=\varphi_{12}\circ\varphi_{01},
-	\qquad\text{hence}\qquad
-	\varphi_{01}\circ\varphi_{02}^{-1}
-	=\varphi_{12}^{-1}.
-	\]
-	
-	For $i=0,1$, pull the defining identity \ref{eq:identity-for-beta} for $\beta$
-	back along
-	\[
-	\operatorname{pr}_{i2}
-	=(\alpha_i,\operatorname{pr}_2):Z\longrightarrow U\times_X V.
-	\]
-	Since
-	\[
-	\operatorname{pr}_0\circ\operatorname{pr}_{i2}
-	=\alpha_i,\qquad
-	\operatorname{pr}_1\circ\operatorname{pr}_{i2}
-	=\operatorname{pr}_2,\qquad
-	h\circ\operatorname{pr}_{i2}=(\alpha_i,\alpha_2),
-	\]
-	we obtain
-	\[
-	\alpha_i^*\beta
-	=
-	\varphi_{i2}^{-1}\circ\operatorname{pr}_2^*\alpha
-	\qquad(i=0,1),
-	\]
-	under the canonical identifications of pullbacks of
-	$\mathcal{F}$.
-	
-	Since
-	$\operatorname{pr}_{01}=(\alpha_0,\alpha_1)$,
-	functoriality of pullback and the preceding identities
-	give
-	\[
-	\begin{aligned}
-		\operatorname{pr}_{01}^*
-		\bigl(\varphi\circ\operatorname{pr}_0^*\beta\bigr)
-		&=
-		\operatorname{pr}_{01}^*\varphi
-		\circ\operatorname{pr}_{01}^*\operatorname{pr}_0^*\beta\\
-		&=
-		\operatorname{pr}_{01}^*\varphi
-		\circ(\operatorname{pr}_0\circ
-		\operatorname{pr}_{01})^*\beta\\
-		&=\varphi_{01}\circ\alpha_0^*\beta\\
-		&=\varphi_{01}\circ\varphi_{02}^{-1}
-		\circ\operatorname{pr}_2^*\alpha\\
-		&=\varphi_{12}^{-1}\circ\operatorname{pr}_2^*\alpha\\
-		&=\alpha_1^*\beta\\
-		&=
-		\operatorname{pr}_{01}^*
-		\bigl(\operatorname{pr}_1^*\beta
-		\circ\mathrm{can}_{\mathcal{F}}\bigr).
-	\end{aligned}
-	\]
-	Here all equalities are understood under the canonical
-	identifications just specified.
-	Thus the two morphisms agree after pullback along
-	$\operatorname{pr}_{01}:Z\to U\times_X U$.
-	By the faithfulness established above, it follows that
-	\[
-	\varphi\circ\operatorname{pr}_0^*\beta
-	=
-	\operatorname{pr}_1^*\beta\circ\mathrm{can}_{\mathcal{F}}.
-	\]
-	Hence $\beta$ is an isomorphism of descent data, proving
-	effectivity over an affine base.
-	
-	
-	
-	
-	Finally for an arbitrary base $X$, choose an affine open cover $\{X_a\}$.
-	By the affine-base case, the restricted descent datum
-	over each $X_a$ descends to
-	$\mathcal{F}_a\in\QCoh(X_a)$.
-	Full faithfulness gives unique isomorphisms
-	\[
-	\mathcal{F}_a|_{X_a\cap X_b}
-	\xrightarrow{\sim}
-	\mathcal{F}_b|_{X_a\cap X_b}
-	\]
-	compatible with the chosen descent isomorphisms.
-	Their cocycle condition follows from uniqueness.
-	Zariski gluing therefore gives
-	$\mathcal{F}\in\QCoh(X)$ and an isomorphism
-	$f^*\mathcal{F}\simeq\mathcal{E}$ compatible with
-	$\varphi$.
-	Thus, $f^*$ is essentially surjective and hence
-	an equivalence.
 \end{proof}
 
 \begin{remark}
