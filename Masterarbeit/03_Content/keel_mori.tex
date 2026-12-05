@@ -283,7 +283,6 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 		\end{tikzcd}
 	\end{equation}
 	We will prove, that the groupoid structure on $\mathcal{X}_2 \rightrightarrows \mathcal{X}_1$ descends to an equivalence relation of schemes $X_2 \rightrightarrows X_1$:
-	
 	Since $X_1$ is a coarse moduli space, the diagonal $e_\mathcal{X} = \Delta: \mathcal{X}_1 \to \mathcal{X}_2$ yields the identity $e_X:X_1 \to X_2$, such that $e_X\pi_1 = e_\mathcal{X}\pi_2$. 
 	Similarily changing the factors yields a morphism $i_\mathcal{X} = (t_\mathcal{X}, s_\mathcal{X}):\mathcal{X}_2 \to \mathcal{X}_2$, which descends to the inverse morphism $i_X: X_2\to X_2$.
 	For the composition morphism let $P := X_2\times_{t, X_1, s} X_2$ and $\mathcal{P} := \mathcal{X}_2 \times_{t_\mathcal{X}, \mathcal{X}_1, s_\mathcal{X}} \mathcal{X}_2$. Since the left square of \ref{eq:groupoid-moduli-space} is cartesian and by associativity of the fibre product, we optain a natural isomorphism:
@@ -417,14 +416,10 @@ From now on we will be working with Deligne-Momford stacks follwing Jarod Alper'
 		\]
 		Hence, $(\tilde{v}, w): \xi = (a, b, \alpha) \xrightarrow{\sim} (a', b', \beta) = \xi'$ is an isomorphism in $\mathcal{X}_2(\bar{k})$. But the image of this isomorphism under $\pi_2$ is just $\operatorname{id}_x$, since $X_2(\bar{k})$ is a set, i.e. a discrete groupoid, which means $x = x'$.
 	\end{proof}
-	
 	Now we apply \ref{lem:quotient-by-etale-eq} and obtain an algebraic space $X_0$ fitting into Diagram \ref{eq:groupoid-moduli-space} and equalizing $s,t$. Denote by $q: X_1 \to X_0$ the quotient map. By commutativity of  \ref{eq:groupoid-moduli-space} we obtain 
 	\begin{align*}
 		q \pi_1 s_\mathcal{X} = q s \pi_2 = q t \pi_2 = q\pi_1 t_\mathcal{X}.
-	\end{align*}
-	
-	
-	
+	\end{align*}	
 	We will now use \etale\ descent to construct a morphism $\pi_0:\mathcal{X}_0 \to X_0$.
 	
 	Set $\alpha = q\pi_1: \mathcal{X}_1 \to X_0$. On the overlaps we have $\alpha s_\mathcal{X} = \alpha t_\mathcal{X}$.
