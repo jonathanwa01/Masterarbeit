@@ -116,11 +116,11 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 \section{DM Stacks}
 
 \begin{definition}[Representable morphism of stacks]
-	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{S})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
+	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{k})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
 \end{definition}
 
 \begin{definition}[Delign-Mumford stack]
-	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{S})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
+	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{k})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
 	\[
 		\Delta_\mathcal{X}:\mathcal{X} \to \mathcal{X}\times\mathcal{X}
 	\]
@@ -155,14 +155,10 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 
 \begin{example}[Quotients by finite groups]
 	\label{ex:finite-group-quotient-dm}
-	Let $S$ be a scheme, let $G$ be a finite group, and let
-	$X$ be an $S$-scheme with a right action of the constant
-	group scheme
-	\[
-	G_S=\coprod_{g\in G}S.
-	\]
+	(\cite[][Example 2.25]{Gomez1999})
+	Let $G$ be a finite \etale\ group scheme over $k$, and let $X$ be a $k$-scheme with a right action of $G$. For a $k$-scheme $T$ write $G_T:=G\times_k T$.
 	The quotient stack $[X/G]$ is defined as follows:
-	For an $S$-scheme $T$, an object of $[X/G](T)$ is a pair
+	For a $k$-scheme $T$, an object of $[X/G](T)$ is a pair
 	$(P,u)$ consisting of a right $G_T$-torsor
 	\[
 	P\longrightarrow T
@@ -182,15 +178,12 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 		\arrow["u"', from=1-1, to=2-2]
 		\arrow["{u'}", from=1-3, to=2-2]
 	\end{tikzcd}\]
-	These groupoids, together with pullback, define a stack,
-	see \cite[][Tag 04UV]{stacks-project}.
-	
 	There is a canonical morphism
 	\[
 	q:X\longrightarrow[X/G],
 	\]
 	sending a morphism $x:T\to X$ to the trivial torsor
-	$T\times_S G_S$ with equivariant map
+	$T\times_k G$ with equivariant map
 	$(t,g)\mapsto x(t)\cdot g$.
 	For any morphism $T\to[X/G]$ corresponding to $(P,u)$ (via $2$-Yoneda),
 	there is a $2$-cartesian diagram
@@ -202,15 +195,15 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 		& {[X/G]}.
 	\end{tikzcd}
 	\]
-	Since $G_S$ is finite \etale\ over $S$, the torsor
-	$P\to T$ is finite \etale\ and surjective.
+	The torsor $P\to T$ is fppf-locally isomorphic to $G_T\to T$, which is finite
+	\etale\ and surjective, and these properties descend along fppf coverings.
 	Thus $q$ is representable, finite \etale, and surjective.
 	In particular, $q$ is an \etale\ atlas, so $[X/G]$
 	is a DM stack.
 \end{example}
 
 
-\begin{example}[A quotient stack of pencils of quadrics up to orthogonal action]
+\begin{example}[A quotient stack of pencils of quadrics up to orthogonal action]\label{ex:pencils-orthogonal-quotient-stack}
 	Let \(k\) be a field with \(\operatorname{char}(k)\neq 2\), and let \(V\) be an
 	\(n\)-dimensional \(k\)-vector space. Let
 	\[
@@ -337,13 +330,13 @@ Viewing sets as discrete groupoids identifies schemes with a special case of sta
 \section{Inertia Stack}
 
 \begin{definition}[Inertia stack]
-	Let \(\mathcal{X}\) be a DM stack over \(S\). The inertia stack of \(\mathcal{X}\), denoted
+	Let \(\mathcal{X}\) be a DM stack over \(k\). The inertia stack of \(\mathcal{X}\), denoted
 	\[
 	\mathcal{I}_{\mathcal{X}},
 	\]
-	is the stack over \((\SchOver{S})_{\mathrm{fppf}}\) defined as follows:
+	is the stack over \((\SchOver{k})_{\mathrm{fppf}}\) defined as follows:
 	
-	For every scheme $U$ over $S$, the groupoid \(I_{\mathcal{X}}(U)\) has
+	For every scheme $U$ over $k$, the groupoid \(I_{\mathcal{X}}(U)\) has
 	\begin{enumerate}
 		\item objects given by pairs \((x,\alpha)\), where
 		\[

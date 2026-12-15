@@ -20,7 +20,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 \end{remark}
 
 \begin{definition}[Algebraic Space]
-	An algebraic space $X$ is a sheaf $X:\SchOver{S} \to \Set$ in the fppf-topology, such that there exists a scheme $U$ and an \etale\ surjection $U\to X$ representable by schemes.
+	An algebraic space $X$ is a sheaf $X:\SchOver{k} \to \Set$ in the fppf-topology, such that there exists a scheme $U$ and an \etale\ surjection $U\to X$ representable by schemes.
 \end{definition}
 
 \begin{remark}
@@ -36,8 +36,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 \begin{lemma}\label{lem:geometric-points-etale-cover}
 	(\cite[][Tag 05VN]{stacks-project})
 	Let $X$ be an algebraic space, and let
-	$\{f_i : X_i \to X\}_{i\in I}$ be an étale covering by algebraic
-	spaces. Let $k$ be an algebraically closed field and
+	$\{f_i : X_i \to X\}_{i\in I}$ be an étale covering by schemes. Let $k$ be an algebraically closed field and
 	$x : \Spec(k) \to X$ a geometric point. Then there exist an
 	index $j\in I$ and a morphism
 	$\tilde{x} : \Spec(k) \to X_j$ such that
@@ -139,7 +138,7 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	\[
 		\mathrm{pr_2}, \sigma: G\times U \rightrightarrows U
 	\]
-	is n \etale groupoid of schemes. The inverse is given by 
+	is an \etale\ groupoid of schemes. The inverse is given by 
 	\begin{align*}
 		i:G\times U &\to G\times U \\
 		(g, u) \mapsto (g^{-1}, gu),
@@ -169,7 +168,7 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	Let $U$ be a scheme and let
 	% https://q.uiver.app/#q=WzAsMixbMCwwLCJSIl0sWzEsMCwiVVxcdGltZXNfUyBVIl0sWzAsMSwidCIsMix7Im9mZnNldCI6MX1dLFswLDEsInMiLDAseyJvZmZzZXQiOi0xfV1d
 	\[\begin{tikzcd}
-		R & {U\times_S U}
+		R & {U\times_k U}
 		\arrow["t"', shift right, from=1-1, to=1-2]
 		\arrow["s", shift left, from=1-1, to=1-2]
 	\end{tikzcd}\]
@@ -205,7 +204,7 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	\[
 	s\circ h_i=f|_{T_i},\qquad t\circ h_i=g|_{T_i}.
 	\]
-	On overlaps, the restrictions of $h_i$ and $h_j$ have the same images under $(s,t):R\to U\times_SU$. Since $(s,t)$ is a monomorphism, they are equal. Because $R$ is representable, it is a sheaf, so the $h_i$ glue uniquely to a morphism $h:T\to R$ with
+	On overlaps, the restrictions of $h_i$ and $h_j$ have the same images under $(s,t):R\to U\times_k U$. Since $(s,t)$ is a monomorphism, they are equal. Because $R$ is a sheaf, the $h_i$ glue uniquely to a morphism $h:T\to R$ with
 	\[
 	s\circ h=f,\qquad t\circ h=g.
 	\]
@@ -215,7 +214,7 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	\[
 	s\circ h=s\circ h',\qquad t\circ h=t\circ h'.
 	\]
-	Since $(s,t):R\to U\times_SU$ is a monomorphism, it follows that $h=h'$. Thus $\varphi(T)$ is injective.
+	Since $(s,t):R\to U\times_k U$ is a monomorphism, it follows that $h=h'$. Thus $\varphi(T)$ is injective.
 	
 	Hence $\varphi$ is an isomorphism of sheaves.
 \end{proof}
@@ -263,8 +262,6 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	We first see that $t:R\to U$ is separated. Since $U$ is affine, $U$ is separated. The canonical morphism
 	\[
 	R \longrightarrow U\times U
-	\longrightarrow
-	U\times U
 	\]
 	is a monomorphism, hence separated. Consequently, $R$
 	is separated, and therefore
@@ -437,5 +434,5 @@ together with identity, inversion, and composition maps satisfying the usual gro
 \end{example}
 
 \begin{remark}
-	This example illustrates perfectly, why algebriac spaces naturally expands the category of schemes. Although $R\rightrightarrows U$ are \etale\ morphisms of schemes, the quotient need not be a scheme again.
+	This example illustrates perfectly, why algebriac spaces naturally expand the category of schemes. Although $R\rightrightarrows U$ are \etale\ morphisms of schemes, the quotient need not be a scheme again.
 \end{remark}
