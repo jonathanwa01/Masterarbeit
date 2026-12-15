@@ -302,8 +302,14 @@ together with identity, inversion, and composition maps satisfying the usual gro
 	In particular, $Y_i$ is a scheme, since $R$ and $U$ are schemes, and $Y_i\to T_i$
 	is separated and étale, being a base change of $t$ and in particular quasi-finite.
 	The identifications $Y_i\cong Y\times_T T_i$ endow the
-	schemes $Y_i$ with a canonical descent datum relative
-	to $\{T_i\to T\}$. Since each $Y_i \to T_i$ is separated and quasi-finite, by Lemma \ref{lem:sep-loc-qf-descent} the descent datum is effective and thus, there exists a scheme $V$ and a morphism $V\to T$, such that the associated fppf sheaf of $V$ is isomorphism to $Y$. Hence $Y$ is representable by a scheme and $p$ is representable by schemes.
+	schemes $Y_i$ with a descent datum relative
+	to $\{T_i\to T\}$ given by
+	\[
+		\varphi_{ij}:Y_i\times_T T_j\cong Y\times_T T_i\times_T T_j \cong T_i\times_T Y_j,
+	\]
+	which satisfy the cocycle condition on $T_i\times_T T_j\times_T T_k$, since they are all induced by the same sheaf $Y$. Thus $(Y_i,\varphi_{ij})$ is a
+	descent datum relative to $\{T_i\to T\}$.
+	Since each $Y_i \to T_i$ is separated and quasi-finite, by Lemma \ref{lem:sep-loc-qf-descent} the descent datum is effective and thus, there exists a scheme $V$ and a morphism $V\to T$, such that the associated fppf sheaf of $V$ is isomorphism to $Y$. Hence $Y$ is representable by a scheme and $p$ is representable by schemes.
 	
 	Moreover, the base change of $Y\to T$ to each $T_i$
 	is the étale morphism $Y_i\to T_i$.

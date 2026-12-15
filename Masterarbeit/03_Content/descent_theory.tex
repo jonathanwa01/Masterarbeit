@@ -927,8 +927,21 @@ is an equalizer. To keep the formulas readable we use the following convention: 
 	these identifications.
 \end{remark}
 
-This is a technical lemma used later in prooving etale quotients of schemes are spaces... bla bla...
+The following technical lemma is used in the proof of
+Proposition \ref{lem:quotient-by-etale-eq}. It shows that the quotient map
+$U\to U/R$ of an \etale\ equivalence relation is representable by schemes, which is the missing step in proving that $U/R$ is an algebraic space.
+
 \begin{lemma}\label{lem:sep-loc-qf-descent}
-	(\cite[Tag 02W8]{stacks-project}) Let $\{X_i \to T\}_{i\in I}$ be an fppf covering of schemes.
-	Let $(V_i/X_i, \varphi_{ij}$ be a descent datum, relative to $\{X_i \to T\}$. If each $V_i \to X_i$ is separated and locally quasi finite, the descent datum is effective.
+	(\cite[Tag 02W8]{stacks-project})
+	Let $\{T_i\to T\}_{i\in I}$ be an fppf covering of schemes.
+	Let $(Y_i/T_i,\varphi_{ij})$ be a descent datum relative to $\{T_i\to T\}$,
+	i.e. schemes $Y_i$ over $T_i$ and isomorphisms of
+	$T_i\times_T T_j$-schemes
+	\[
+		\varphi_{ij}:Y_i\times_T T_j\xrightarrow{\cong}T_i\times_T Y_j
+	\]
+	satisfying the cocycle condition on $T_i\times_T T_j\times_T T_k$.
+	If each $Y_i\to T_i$ is separated and locally quasi-finite, then the
+	descent datum is effective, i.e.\ there is a scheme $V$ over $T$ and
+	isomorphisms $Y_i\cong T_i\times_T V$ of $T_i$-schemes.
 \end{lemma}
