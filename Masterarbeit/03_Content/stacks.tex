@@ -193,75 +193,6 @@ Quotient stacks $[X/G]$ are the fundamental examples of stacks, since they appea
 \end{center}
 
 
-\section{DM Stacks}
-
-\begin{definition}[Representable morphism of stacks]
-	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{k})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
-\end{definition}
-
-\begin{definition}[Delign-Mumford stack]
-	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{k})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
-	\[
-		\Delta_\mathcal{X}:\mathcal{X} \to \mathcal{X}\times\mathcal{X}
-	\]
-	is representable by algebraic spaces. We call the map $U\to \mathcal{X}$ \etale\ atlas.
-\end{definition}
-
-
-\begin{definition}[Points of algebraic stacks]
-	Let $\mathcal{X}$ be a DM stack, $K, L$ two fields and let $p:\Specof{K}\to \mathcal{X}$, $q: \Specof{L}\to \mathcal{X}$ be a morphisms of stacks. We call $p$ and $q$ equivalent, if there exists a field $\Omega$ such that the following diagram is $2$-commutative:
-	% https://q.uiver.app/#q=WzAsNCxbMCwwLCJcXFNwZWNvZntcXE9tZWdhfSJdLFsxLDAsIlxcU3BlY29me0t9Il0sWzAsMSwiXFxTcGVjb2Z7TH0iXSxbMSwxLCJcXG1hdGhjYWx7WH0iXSxbMSwzLCJwIl0sWzIsMywicSIsMl0sWzAsMl0sWzAsMV1d
-	\[\begin{tikzcd}
-		{\Specof{\Omega}} & {\Specof{K}} \\
-		{\Specof{L}} & {\mathcal{X}}
-		\arrow[from=1-1, to=1-2]
-		\arrow[from=1-1, to=2-1]
-		\arrow["p", from=1-2, to=2-2]
-		\arrow["q"', from=2-1, to=2-2]
-	\end{tikzcd}\]
-	A point of $\mathcal{X}$ is an equivalence class of morphisms $\Specof{K}\to \mathcal{X}$ for a field $K$. We write $|\mathcal{X}|$ for the set of points of $\mathcal{X}$.
-\end{definition}
-
-\begin{remark}
-	The fact that $|\mathcal{X}|$ is a set rather than a proper class relies critically on $\mathcal{X}$ being a DM stack. For a general stack, the collection of all isomorphism classes of morphisms $\Specof{K}\to \mathcal{X}$, as $K$ ranges over all fields, forms a priori only a proper class in ZFC set theory, since there is no bound on the cardinality of $K$.
-	
-	For a DM stack however, this issue is resolved by the existence of an \etale\ surjective presentation $U\to \mathcal{X}$ from a scheme $U$. Since $|U|$ is a genuine set and the map $U\to \mathcal{X}$ is surjective (\cite[][Tag 04XI]{stacks-project}), every point of $|\mathcal{X}|$ is represented by a point of $U$. One then sees, that $|\mathcal{X}|$ is the set-theoretic quotient $|U|/|R|$, where $R=U\times_X U$ is the algebraic space encoding the equivalence relation. This is indeed a set, and one verifies that it agrees with the description via field-valued points.
-\end{remark}
-
-\begin{definition}[\Etale\ morphism of algebraic stacks]
-	Let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of DM stacks. We call $f$ \etale, if it is representable and for all schemes $U\to \mathcal{Y}$, the morphism $U\times_\mathcal{Y}\mathcal{X}\to U$ is \etale.
-\end{definition}
-
-
-\begin{example}[Quotient stack by group action]
-	\label{ex:group-quotient-stack}
-	(\cite[][Example 2.25]{Gomez1999})
-	Let $G$ be a finite \etale\ group scheme over $k$, and let $X$ be a $k$-scheme with a right action of $G$. By Proposition \ref{prop:group-quotient-stack}, $[X/G]$ is a stack.
-	There is a canonical morphism
-	\[
-	q:X\longrightarrow[X/G],
-	\]
-	sending a morphism $x:T\to X$ to the trivial torsor
-	$T\times_k G$ with equivariant map
-	$(t,g)\mapsto x(t)\cdot g$.
-	For any morphism $T\to[X/G]$ corresponding to $(P,u)$ (via $2$-Yoneda),
-	there is a $2$-cartesian diagram
-	\[
-	\begin{tikzcd}
-		P \arrow[r,"u"] \arrow[d]
-		& X \arrow[d,"q"] \\
-		T \arrow[r]
-		& {[X/G]}.
-	\end{tikzcd}
-	\]
-
-	The torsor $P\to T$ is fppf-locally isomorphic to $G_T\to T$, which is finite
-	\etale\ and surjective, and these properties descend along fppf coverings.
-	Thus $q$ is representable, finite \etale, and surjective.
-	In particular, $q$ is an \etale\ atlas, so $[X/G]$ is a DM stack.
-\end{example}
-
-
 \begin{example}[A quotient stack of pencils of quadrics up to orthogonal action]\label{ex:pencils-orthogonal-quotient-stack}
 	Let \(k\) be a field with \(\operatorname{char}(k)\neq 2\), and let \(V\) be an
 	\(n\)-dimensional \(k\)-vector space. Let
@@ -383,6 +314,75 @@ Quotient stacks $[X/G]$ are the fundamental examples of stacks, since they appea
 	\]
 	has nontrivial stabilizers at every point. In particular, it is a genuinely
 	stacky quotient rather than an ordinary quotient scheme or algebraic space.
+\end{example}
+
+
+\section{DM Stacks}
+
+\begin{definition}[Representable morphism of stacks]
+	Let $\mathcal{X}, \mathcal{Y}$ be stacks over $(\SchOver{k})_{fppf}$ and let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of stacks. We call $f$ representable by algebraic spaces, if for all schemes $U$ over $S$ and $U\to \mathcal{Y}$, $U\times_{\mathcal{Y}} \mathcal{X}$ is an algebraic space.
+\end{definition}
+
+\begin{definition}[Delign-Mumford stack]
+	A Delign-Mumford stack $\mathcal{X}$, often just called a DM stack, is a stack over $(\SchOver{k})_{fppf}$, such that there exists a scheme $U$ and a morphism $U\to \mathcal{X}$, which is surjective and \etale, such that
+	\[
+		\Delta_\mathcal{X}:\mathcal{X} \to \mathcal{X}\times\mathcal{X}
+	\]
+	is representable by algebraic spaces. We call the map $U\to \mathcal{X}$ \etale\ atlas.
+\end{definition}
+
+
+\begin{definition}[Points of algebraic stacks]
+	Let $\mathcal{X}$ be a DM stack, $K, L$ two fields and let $p:\Specof{K}\to \mathcal{X}$, $q: \Specof{L}\to \mathcal{X}$ be a morphisms of stacks. We call $p$ and $q$ equivalent, if there exists a field $\Omega$ such that the following diagram is $2$-commutative:
+	% https://q.uiver.app/#q=WzAsNCxbMCwwLCJcXFNwZWNvZntcXE9tZWdhfSJdLFsxLDAsIlxcU3BlY29me0t9Il0sWzAsMSwiXFxTcGVjb2Z7TH0iXSxbMSwxLCJcXG1hdGhjYWx7WH0iXSxbMSwzLCJwIl0sWzIsMywicSIsMl0sWzAsMl0sWzAsMV1d
+	\[\begin{tikzcd}
+		{\Specof{\Omega}} & {\Specof{K}} \\
+		{\Specof{L}} & {\mathcal{X}}
+		\arrow[from=1-1, to=1-2]
+		\arrow[from=1-1, to=2-1]
+		\arrow["p", from=1-2, to=2-2]
+		\arrow["q"', from=2-1, to=2-2]
+	\end{tikzcd}\]
+	A point of $\mathcal{X}$ is an equivalence class of morphisms $\Specof{K}\to \mathcal{X}$ for a field $K$. We write $|\mathcal{X}|$ for the set of points of $\mathcal{X}$.
+\end{definition}
+
+\begin{remark}
+	The fact that $|\mathcal{X}|$ is a set rather than a proper class relies critically on $\mathcal{X}$ being a DM stack. For a general stack, the collection of all isomorphism classes of morphisms $\Specof{K}\to \mathcal{X}$, as $K$ ranges over all fields, forms a priori only a proper class in ZFC set theory, since there is no bound on the cardinality of $K$.
+	
+	For a DM stack however, this issue is resolved by the existence of an \etale\ surjective presentation $U\to \mathcal{X}$ from a scheme $U$. Since $|U|$ is a genuine set and the map $U\to \mathcal{X}$ is surjective (\cite[][Tag 04XI]{stacks-project}), every point of $|\mathcal{X}|$ is represented by a point of $U$. One then sees, that $|\mathcal{X}|$ is the set-theoretic quotient $|U|/|R|$, where $R=U\times_X U$ is the algebraic space encoding the equivalence relation. This is indeed a set, and one verifies that it agrees with the description via field-valued points.
+\end{remark}
+
+\begin{definition}[\Etale\ morphism of algebraic stacks]
+	Let $f:\mathcal{X} \to \mathcal{Y}$ be a morphism of DM stacks. We call $f$ \etale, if it is representable and for all schemes $U\to \mathcal{Y}$, the morphism $U\times_\mathcal{Y}\mathcal{X}\to U$ is \etale.
+\end{definition}
+
+
+\begin{example}[Quotient stack by group action]
+	\label{ex:group-quotient-stack}
+	(\cite[][Example 2.25]{Gomez1999})
+	Let $G$ be a finite \etale\ group scheme over $k$, and let $X$ be a $k$-scheme with a right action of $G$. By Proposition \ref{prop:group-quotient-stack}, $[X/G]$ is a stack.
+	There is a canonical morphism
+	\[
+	q:X\longrightarrow[X/G],
+	\]
+	sending a morphism $x:T\to X$ to the trivial torsor
+	$T\times_k G$ with equivariant map
+	$(t,g)\mapsto x(t)\cdot g$.
+	For any morphism $T\to[X/G]$ corresponding to $(P,u)$ (via $2$-Yoneda),
+	there is a $2$-cartesian diagram
+	\[
+	\begin{tikzcd}
+		P \arrow[r,"u"] \arrow[d]
+		& X \arrow[d,"q"] \\
+		T \arrow[r]
+		& {[X/G]}.
+	\end{tikzcd}
+	\]
+
+	The torsor $P\to T$ is fppf-locally isomorphic to $G_T\to T$, which is finite
+	\etale\ and surjective, and these properties descend along fppf coverings.
+	Thus $q$ is representable, finite \etale, and surjective.
+	In particular, $q$ is an \etale\ atlas, so $[X/G]$ is a DM stack.
 \end{example}
 
 
