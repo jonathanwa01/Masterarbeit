@@ -1,0 +1,65 @@
+\chapter{Introduction}
+
+
+\section*{From homotopy quotients to stacks}
+
+Quotients are badly behaved in algebraic geometry, just as they are in topology.
+If a finite group $G$ acts on a space $X$, the strict orbit space $X/G$ identifies
+points in the same orbit but forgets the stabilizers.
+The homotopy quotient $EG\times_G X$ remembers them: its fundamental groupoid
+is the action groupoid, and the stabilizer $G_x$ reappears as the
+automorphism group of the point $[x]$.
+In topology, passing from $X/G$ to $EG\times_G X$ is the standard approach
+for non-free actions.
+
+Stacks play the same role in algebraic geometry.
+A stack on the site $(\Sch/S)_{\mathrm{\acute et}}$ is a pseudofunctor
+$\mathcal X \colon (\Sch/S)^{\op}\to \Grpd$ satisfying descent, i.e. sections over a cover are the groupoid of compatible local sections together with
+gluing isomorphisms.
+Compared with a sheaf of sets, one level is added: Objects have
+isomorphisms, and isomorphisms are compared with $2$-morphisms. The fibre products are accordingly $2$-fibre products. These are homotopy pullbacks of groupoids, and the descent condition says that $\mathcal X(U)$ is the homotopy limit of $\mathcal X$ over the \v{C}ech nerve of a cover
+$\{U_i\to U\}$. This is exactly the formalism of the simplicial sets and $\infty$-categories familiar from algebraic topology, truncated to
+the first nontrivial level.
+Indeed, the natural home of these objects is the $\infty$-category
+$\inftyStk$ of sheaves of $\infty$-groupoids. Algebraic spaces are its
+discrete objects, and the stacks of this thesis are its $1$-truncated objects,
+that is, those whose values are groupoids rather than higher groupoids.
+We work entirely in this $1$-truncated setting and use $2$-categorical language, while the higher viewpoint serves as motivation only.
+
+The prototype is the quotient stack $[\Specof{A}/G]$, which assigns to a
+scheme $T$ the groupoid of $G$-torsors $P\to T$ with a $G$-equivariant map
+$P\to \Specof{A}$.
+It is the algebraic counterpart of the Borel construction, and
+Deligne--Mumford stacks are those that are \etale-locally of this form
+\cite{alper2026stacks}.
+
+\section*{Coarse moduli spaces}
+
+Stacks keep information, but one often wants a scheme or algebraic space. A coarse moduli space is the best approximation for a DM stack $\mathcal X$, which is given by a map $\pi\colon \mathcal X\to X$ to an algebraic space that is universal among maps to algebraic spaces and induces a bijection
+$|\mathcal X(\bar k)|\to X(\bar k)$ on geometric points.
+It is the analogue of the orbit space $X/G$, and $\pi$ is the analogue
+of the quotient map $EG\times_G X\to X/G$.
+In the affine case is is explicitly given by $[\Specof{A}/G]\to\Specof{A^G}$.
+The coarse space forgets the automorphisms.
+
+The Keel Mori Theorem \cite{keelmori1997} states that no further
+choices are needed. Every DM stack that is separated and of finite type
+over a field $k$ has a coarse moduli space which is a separated algebraic space.
+Equivalently, the inertia $\mathcal I_{\mathcal X}\to\mathcal X$ is finite.
+The theorem is the reason the coarse spaces of interest exist at all.
+
+
+\section*{Approach and structure}
+
+We follow Alper's approach \cite{alper2026stacks}, which is based on the
+\etale-local structure of DM stacks rather than on the original proof.
+Around each geometric point $x$ there is an affine \etale\ morphism
+$[\Specof{A}/G_x]\to\mathcal X$, which induces an isomorphism on stabilizers. The affine quotient $\Specof{A^{G_x}}$ is the local coarse space.
+The proof is an instance of local-to-global gluing:
+One shows that the local coarse spaces form an \etale\ groupoid, with objects
+and morphisms given by the invariant rings of the affine quotients,
+and passes to the quotient of that groupoid, an algebraic space.
+Technically, this is a descent argument, built from $2$-cartesian diagrams
+and the stability of coarse moduli spaces under flat base change.
+
+The chapters build the necessary tools. Chapters 2, 3  and 4 cover  \etale\ morphisms and Grothendieck topologies. Chapters 4 to 6 cover descent theory, representable sheaves, algebraic spaces and stacks. Chapter 7 treats coarse moduli spaces and the affine case. And finally, Chapter 8 contains the proof of the Keel-Mori theorem.
