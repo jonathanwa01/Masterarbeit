@@ -33,11 +33,6 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	is again an \etale\ surjection. It follows that every algebraic space admits an \etale\ cover by affine schemes.
 \end{remark}
 
-\begin{theorem}[Representability of the Diagonal]
-	(\cite[][(Theorem 4.2.1), p.~118]{alper2026stacks})
-	The diagonal $\Delta_X: X\to X\times X$ of an algebraic space $X$ is represantable by schemes.
-\end{theorem}
-
 \begin{lemma}\label{lem:geometric-points-etale-cover}
 	(\cite[][Tag 05VN]{stacks-project})
 	Let $X$ be an algebraic space, and let
@@ -131,22 +126,11 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	We often supress the $c, e, i$ and simply call $R\rightrightarrows U$ an etale groupoid.
 \end{definition}
 
-\begin{remark}
-	A groupoid is a category in which every morphism is invertible.
-	To express this notion geometrically, we regard the objects and
-	morphisms as spaces $U$ and $R$, respectively, equipped with source
-	and target maps
-	\[
+A groupoid is a category in which every morphism is invertible. To express this notion geometrically, we regard the objects and morphisms as spaces $U$ and $R$, respectively, equipped with source and target maps
+\[
 	s,t\colon R\rightrightarrows U,
-	\]
-	together with identity, inversion, and composition maps satisfying
-	the usual groupoid axioms.
-	This formulation allows us to consider groupoids internal to
-	categories such as schemes or algebraic spaces, and to impose
-	geometric conditions on their structure maps.
-	In particular, we call such a groupoid \etale\ if both $s$ and $t$
-	are \etale.
-\end{remark}
+\]
+together with identity, inversion, and composition maps satisfying the usual groupoid axioms. This formulation allows us to consider groupoids internal to categories such as schemes or algebraic spaces, and to impose geometric conditions on their structure maps. In particular, we call such a groupoid \etale\ if both $s$ and $t$ are \etale.
 
 \begin{example}
 	(\cite[][Example 4.4.3]{alper2026stacks})
@@ -180,7 +164,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 \end{remark}
 
 
-\begin{proposition}\label{prop:etale-quotient-isom}
+\begin{lemma}\label{prop:etale-quotient-isom}
 	Let $U$ be a scheme and let
 	% https://q.uiver.app/#q=WzAsMixbMCwwLCJSIl0sWzEsMCwiVVxcdGltZXNfUyBVIl0sWzAsMSwidCIsMix7Im9mZnNldCI6MX1dLFswLDEsInMiLDAseyJvZmZzZXQiOi0xfV1d
 	\[\begin{tikzcd}
@@ -197,7 +181,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	R \to U\times_X U,\qquad h\mapsto (s\circ h,t\circ h),
 	\]
 	is an isomorphism of sheaves.
-\end{proposition}
+\end{lemma}
 
 \begin{proof}
 	Let $p:U\to X$ be the canonical map. For every scheme $T$, the set
@@ -235,11 +219,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	Hence $\varphi$ is an isomorphism of sheaves.
 \end{proof}
 
-
-
-
-
-\begin{lemma}[Quotients by \etale\ equivalence relations]\label{lem:quotient-by-etale-eq}
+\begin{proposition}[Quotients by \etale\ equivalence relations]\label{lem:quotient-by-etale-eq}
 	(\cite[Tag 0265]{stacks-project})
 	Let $U$ be an affine scheme and let
 	\[
@@ -255,7 +235,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	\]
 	is surjective and \etale.
 	We will denote the algebraic space $X$ by $U/R$.
-\end{lemma}
+\end{proposition}
 
 
 \begin{proof}
@@ -285,9 +265,9 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	\]
 	is a monomorphism, hence separated. Consequently, $R$
 	is separated, and therefore
-	$t:R\to U$ is separated. Since $t$ is also étale, it is
-	locally quasi-finite.
+	$t:R\to U$ is separated.
 	
+	Next we proof, that $U \to X$ is representable.
 	Let $a:T\to X$ be a morphism from a scheme, and set
 	\[
 	Y:=T\times_X U.
@@ -316,7 +296,7 @@ We have seen in Theorem \ref{thm:representable-fppf-sheaf} that the representabl
 	\cong T_i\times_{f_i,U,t}R
 	=:Y_i.
 	\]
-	In particular, $Y_i$ is a scheme, since $R$ and $U$ are schemes, and $Y_i\to T_i$
+	In particular, $Y_i$ is a scheme, since $R$, $U$ and $T_i$ are schemes, and $Y_i\to T_i$
 	is separated and étale, being a base change of $t$ and in particular quasi-finite.
 	The identifications $Y_i\cong Y\times_T T_i$ endow the
 	schemes $Y_i$ with a descent datum relative
