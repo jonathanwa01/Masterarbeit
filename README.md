@@ -55,7 +55,7 @@ The script runs PDFLaTeX, Biber, and further PDFLaTeX passes to resolve the bibl
 ├── scripts/
 │   └── build.sh              # Local and CI build script
 │   └── reference-check.sh    # Local script to list unused references
-│   └── reference-check.sh    # test tex file to run reference checker
+│   └── reference-check.tex    # test tex file to run reference checker
 ├── LICENSE
 └── README.md
 ```
