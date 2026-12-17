@@ -94,7 +94,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 	\{X_i\times_Y\Specof{k}\to\Specof{k}\}_i.
 	\]
 	Since the family is jointly surjective, there exists an $i\in I$ such that $X_i \times_Y \Specof{k}$ is not empty.
-	By Corollary \ref{lem:etale-over-field} this morphism admits a section.
+	By Lemma \ref{lem:etale-over-field} this morphism admits a section.
 	Composing this section with the projection to $X_i$ gives the required lift.
 \end{proof}
 
@@ -259,7 +259,7 @@ To pass from covering families to single morphisms we need that $F$ converts dis
 \end{proof}
 
 \begin{corollary}[Sheaves via \v{C}ech descent]\label{cor:sheaf-via-cech}
-	Let $\tau\in\{\text{\etale}, \mathrm{fppf}, \mathrm{fpqc}\}$ and let $F$ be a presheaf on $\Sch$. Then $F$ satisfies the sheaf condition for all $\tau$-coverings if and only if
+	Let $\tau\in\{\text{\etale}, \mathrm{fppf}\}$ and let $F$ be a presheaf on $\Sch$. Then $F$ satisfies the sheaf condition for all $\tau$-coverings if and only if
 	\begin{enumerate}
 		\item $F$ satisfies the sheaf condition for all Zariski coverings, and
 		\item $F$ satisfies descent along every $\tau$-covering $p:U\to X$.
