@@ -8,7 +8,7 @@ local-to-global constructions.
 
 ## Mathematical focus
 
-- Delign-Mumford stacks and coarse moduli spaces
+- Deligne-Mumford stacks and coarse moduli spaces
 - Descent and the reconstruction of global objects from local data
 - Quotients by finite groups and invariant rings
 - Étale local constructions and gluing
