@@ -6,13 +6,9 @@ A master's thesis on Deligne–Mumford stacks and coarse moduli spaces,
 with an emphasis on descent, finite-group quotients, and
 local-to-global constructions.
 
-## Download the thesis
-
-The document is a working draft and may contain incomplete arguments or material subject to revision.
-
 ## Mathematical focus
 
-- Delign-Mumford stacks and coarse moduli spaces
+- Deligne-Mumford stacks and coarse moduli spaces
 - Descent and the reconstruction of global objects from local data
 - Quotients by finite groups and invariant rings
 - Étale local constructions and gluing

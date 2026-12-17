@@ -1,6 +1,6 @@
 \chapter{Descent Theory}\label{chap:descent-theory}
 
-In Chapter~\ref{chap:grothendieck-topologies} we formulated the sheaf condition via the \v{C}ech nerve: A presheaf of sets $F$ satisfies descent along $p:U\to X$ if
+In Chapter~\ref{chap:grothendieck-topology} we formulated the sheaf condition via the \v{C}ech nerve: A presheaf of sets $F$ satisfies descent along $p:U\to X$ if
 \[
 F(X)\xrightarrow{\ \cong\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
 \]
@@ -394,7 +394,7 @@ is an equivalence.
 \end{remark}
 
 \begin{remark}[Sets, groupoids and categories]\label{rem:desc-sets}
-	Definition~\ref{def:classical-descent-data} contains the sheaf condition of Chapter~\ref{chap:grothendieck-topologies} and the descent condition for stacks as special cases.
+	Definition~\ref{def:classical-descent-data} contains the sheaf condition of Chapter~\ref{chap:grothendieck-topology} and the descent condition for stacks as special cases.
 	\begin{enumerate}
 		\item \textbf{Sets.} Let $F:\CatC^{\op}\to\Set$ be a presheaf, regarded as a pseudofunctor with discrete values. An isomorphism $\mathrm{pr}_0^*\xi\to\mathrm{pr}_1^*\xi$ in the discrete category $F(U\times_XU)$ exists if and only if $\mathrm{pr}_0^*\xi=\mathrm{pr}_1^*\xi$, and then it is the identity, so the cocycle condition is automatic. Hence $\Desc_f(F)$ is the discrete category on $\Eq\bigl(F(U)\rightrightarrows F(U\times_XU)\bigr)$, and $F$ satisfies descent along $f$ in the sense of Definition~\ref{con:pullback-to-descent} if and only if it does so in the sense of Definition~\ref{def:cech-descent}, by Proposition~\ref{prop:cech-descent-equalizer}.
 		\item \textbf{Groupoids.} If $F$ is fibred in groupoids, the gluing isomorphisms are additional data and the cocycle condition is a genuine condition. Every morphism of descent data is invertible, so $\Desc_f(F)$ is a groupoid. This is the situation of Definition~\ref{def:stack}.
@@ -604,11 +604,11 @@ an $R$-submodule of $N$. If $a:(N,\varphi)\to(N',\varphi')$ is a morphism, then 
 
 \section{fppf descent for quasi-coherent sheaves}
 
-We now globalize the results from \ref{sec:fppf-descent-for-modules}. By Definition \ref{def:classical-descent-data}, given a morphism $f:U\to X$ of schemes, an object of $\Desc(U/X)=\Desc_f(\QCoh)$ is a pair $(\mathcal{E},\varphi)$ of $\mathcal{E}\in\QCoh(U)$ and an isomorphism $\varphi:\mathrm{pr}_0^*\mathcal{E}\to\mathrm{pr}_1^*\mathcal{E}$ on $U\times_XU$ with $\mathrm{pr}_{02}^*\varphi=\mathrm{pr}_{12}^*\varphi\circ\mathrm{pr}_{01}^*\varphi$, and morphisms are given by $a:\mathcal{E}\to\mathcal{E}'$ with $\varphi'\circ\mathrm{pr}_0^*a=\mathrm{pr}_1^*a\circ\varphi$. In particular, for $\mathcal{F},\mathcal{G}\in\QCoh(X)$, $f^*$ is bijective on $\Hom(\mathcal{F},\mathcal{G})$ if and only if
+We now globalize the results from \ref{sec:fppf-descent-for-modules}. By Definition \ref{def:classical-descent-data}, given a morphism $f:U\to X$ of schemes, an object of $\Desc(U/X)=\Desc_f(\QCoh)$ is a pair $(\mathcal{E},\varphi)$ of $\mathcal{E}\in\QCoh(U)$ and an isomorphism $\varphi:\mathrm{pr}_0^*\mathcal{E}\to\mathrm{pr}_1^*\mathcal{E}$ on $U\times_XU$ with $\mathrm{pr}_{02}^*\varphi=\mathrm{pr}_{12}^*\varphi\circ\mathrm{pr}_{01}^*\varphi$, and morphisms are given by $a:(\mathcal{E}, \varphi)\to(\mathcal{E}', \varphi')$ with $\varphi'\circ\mathrm{pr}_0^*a=\mathrm{pr}_1^*a\circ\varphi$. In particular, for $\mathcal{F},\mathcal{G}\in\QCoh(X)$, $f^*$ is bijective on $\Hom(\mathcal{F},\mathcal{G})$ if and only if
 \[
 \Hom(\mathcal{F},\mathcal{G})\xrightarrow{\ f^*\ }\Hom(f^*\mathcal{F},f^*\mathcal{G})\ \substack{\xrightarrow{\ \mathrm{pr}_0^*\ }\\[-0.2em]\xrightarrow[\ \mathrm{pr}_1^*\ ]{}}\ \Hom\bigl((f\mathrm{pr}_0)^*\mathcal{F},(f\mathrm{pr}_0)^*\mathcal{G}\bigr)
 \]
-is an equalizer. To keep the formulas readable we use the following convention: on a fibre product of copies of $U$ and $U'$, an index such as $\varphi_{u_0u}$ denotes the pullback of $\varphi$ along the projection to the indicated two factors (composed with $g:U'\to U$ where necessary).
+is an equalizer.
 
 
 \begin{lemma}[The affine case]\label{lem:qcoh-descent-affine}
@@ -616,7 +616,7 @@ is an equalizer. To keep the formulas readable we use the following convention: 
 \end{lemma}
 
 \begin{proof}
-	The ring map $R\to S$ is faithfully flat (\cite[][Tag 00HQ]{stacks-project}), and $\Specof{S}\times_{\Specof{R}}\Specof{S}=\Specof{S\otimes_RS}$. The pseudonatural equivalence $\mathcal{M}\simeq\QCoh|_{\Aff}$, $M\mapsto\widetilde{M}$, of Example~\ref{ex:fibred-categories}(2) induces, by Lemma~\ref{lem:desc-pseudonatural}(1), an equivalence $\Desc(S/R)\simeq\Desc_h(\QCoh)$ compatible with the canonical functors from $\Mod_R\simeq\QCoh(\Specof{R})$. Now apply Theorem~\ref{thm:faithfully-flat-descent-modules}.
+	The ring map $R\to S$ is faithfully flat (\cite[][Tag 00HQ]{stacks-project}), and $\Specof{S}\times_{\Specof{R}}\Specof{S}=\Specof{S\otimes_RS}$. The natural equivalence $\mathcal{M}\simeq\QCoh|_{\Aff}$, $M\mapsto\widetilde{M}$, of Example~\ref{ex:fibred-categories}(2) induces, by Lemma~\ref{lem:desc-pseudonatural}(1), an equivalence $\Desc(S/R)\simeq\Desc_h(\QCoh)$ compatible with the canonical functors from $\Mod_R\simeq\QCoh(\Specof{R})$. Now apply Theorem~\ref{thm:faithfully-flat-descent-modules}.
 \end{proof}
 
 
@@ -934,14 +934,12 @@ We now deduce from fppf descent for quasi-coherent sheaves that every scheme def
 	\[
 	h_X\cong\Hom_{\Ring}(A,-)\circ\Gamma(-, \mathcal{O}_{(-)}).
 	\]
-	The representable functor $\Hom_{\Ring}(A,-):\Ring\to\Set$ preserves all limits, in particular equalizers and by the adjunction $\Gamma \dashv \Spec$, $\Gamma$ preserves all limites. Hence, applying $\Hom_{\Ring}(A, - )$ to the equalizer of Corollary \ref{cor:structure-sheaf-fppf} shows that
+	The representable functor $\Hom_{\Ring}(A,-):\Ring\to\Set$ preserves all limits, in particular equalizers and by the adjunction $\Gamma \dashv \Spec$, $\Gamma$ preserves all limits. Hence, applying $\Hom_{\Ring}(A, - )$ to the equalizer of Corollary \ref{cor:structure-sheaf-fppf} shows that
 	\[
 	h_X(T)\longrightarrow h_X(U)\rightrightarrows h_X(U\times_TU)
 	\]
 	is an equalizer, which means that $h_X$ satisfies descent along $p$ by Proposition \ref{prop:cech-descent-equalizer}.
 \end{proof}
-
-For a general target, the only additional input is that open subsets descend along fppf coverings.
 
 
 \begin{theorem}\label{thm:representable-fppf-sheaf}

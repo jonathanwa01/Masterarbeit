@@ -1,4 +1,4 @@
-\chapter{Grothendieck Topologies}\label{chap:grothendieck-topologies}
+\chapter{Grothendieck Topologies}\label{chap:grothendieck-topology}
 
 In this chapter, we introduce Grothendieck topologies on categories as a generalization of classical topologies on spaces. Given a topological space $X$, its open subsets form a category $\mathrm{Open}(X)$, whose objects are the open sets $U\subset X$ and whose morphisms are inclusions $V\hookrightarrow U$. Sheaves on $X$ can be viewed as contravariant functors on this category that satisfy a gluing condition with respect to open coverings. In this way, the usual notion of ``covering an open subset $U$ by smaller opens $\{U_i\subset U\}$'' is encoded purely in terms of the category $\mathrm{Open}(X)$.
 
@@ -95,7 +95,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 	\{X_i\times_Y\Specof{k}\to\Specof{k}\}_i.
 	\]
 	Since the family is jointly surjective, there exists an $i\in I$ such that $X_i \times_Y \Specof{k}$ is not empty.
-	By Corollary \ref{lem:etale-over-field} this morphism admits a section.
+	By Lemma \ref{lem:etale-over-field} this morphism admits a section.
 	Composing this section with the projection to $X_i$ gives the required lift.
 \end{proof}
 
@@ -260,7 +260,7 @@ To pass from covering families to single morphisms we need that $F$ converts dis
 \end{proof}
 
 \begin{corollary}[Sheaves via \v{C}ech descent]\label{cor:sheaf-via-cech}
-	Let $\tau\in\{\text{\etale}, \mathrm{fppf}, \mathrm{fpqc}\}$ and let $F$ be a presheaf on $\Sch$. Then $F$ satisfies the sheaf condition for all $\tau$-coverings if and only if
+	Let $\tau\in\{\text{\etale}, \mathrm{fppf}\}$ and let $F$ be a presheaf on $\Sch$. Then $F$ satisfies the sheaf condition for all $\tau$-coverings if and only if
 	\begin{enumerate}
 		\item $F$ satisfies the sheaf condition for all Zariski coverings, and
 		\item $F$ satisfies descent along every $\tau$-covering $p:U\to X$.
