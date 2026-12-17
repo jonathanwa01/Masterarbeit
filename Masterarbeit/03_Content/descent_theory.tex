@@ -2,7 +2,7 @@
 
 In Chapter~\ref{chap:grothendieck-topologies} we formulated the sheaf condition via the \v{C}ech nerve: A presheaf of sets $F$ satisfies descent along $p:U\to X$ if
 \[
-F(X)\xrightarrow{\ \sim\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
+F(X)\xrightarrow{\ \cong\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
 \]
 and by Lemma~\ref{lem:tot-cosimplicial-set} only the truncation $\Delta_{\le 1}$ of the indexing category matters, since $\Set$ is a $1$ category and all higher coherence are satisfied automatically. Hence, the condition becomes an equalizer condition on $U$ and $U\times_XU$. In this chapter $F$ takes values in categories and groupoids, the main examples being quasi-coherent sheaves and modules. Two things change. First, pullbacks compose only up to canonical isomorphism, so $F$ is a \emph{pseudofunctor} rather than a functor.
 Second, compatibility of local data is no longer an equality on $U\times_XU$ but a specified isomorphism, which in fact has to satisfy a cocycle condition on $U\times_XU\times_XU$.
@@ -10,7 +10,7 @@ These changes reflect the $2$-categorical nature of \Grpd.
 
 We take this explicit description, an object over $U$, an isomorphism over $U\times_XU$ and a cocycle condition over $U\times_XU\times_XU$, as the definition of the descent category (Definition~\ref{def:classical-descent-data}). It is the description used in all computations below. Its conceptual meaning however is the $2$-categorical analogue of the limit
 \[
-F(X)\;\simeq\;\Tot F\bigl((U/X)_\bullet\bigr).
+F(X)\;\cong\;\Tot F\bigl((U/X)_\bullet\bigr).
 \]
 The classical description arises naturally from the $2$-categorical totalization depending only on $\Delta_{\le 2}$, which is the $2$-categorical analogue of Lemma~\ref{lem:tot-cosimplicial-set}, of the following diagram:
 % https://q.uiver.app/#q=WzAsNCxbMSwwLCJGKFUpIl0sWzAsMCwiRihYKSJdLFsyLDAsIkYoVVxcdGltZXNfWFUpIl0sWzMsMCwiRihVXFx0aW1lc19YVVxcdGltZXNfWFUpIl0sWzEsMF0sWzAsMiwiIiwwLHsib2Zmc2V0IjoxfV0sWzAsMiwiIiwwLHsib2Zmc2V0IjotMX1dLFsyLDNdLFsyLDMsIiIsMCx7Im9mZnNldCI6LTJ9XSxbMiwzLCIiLDAseyJvZmZzZXQiOjJ9XV0=
@@ -487,7 +487,7 @@ The homotopical input is the following standard fact: An augmented cosimplicial 
 \end{proof}
 
 \begin{lemma}[The split case]\label{lem:amitsur-split}
-	(\cite[][Lemma~35.3.5, Tag 023F]{stacks-project})
+	(\cite[][Tag 023F]{stacks-project})
 	Suppose $R\to S$ has a retraction $\sigma:S\to R$ of $R$-algebras. Then for every $R$-module $M$ the augmented Amitsur complex is exact.
 \end{lemma}
 
@@ -501,7 +501,7 @@ The homotopical input is the following standard fact: An augmented cosimplicial 
 \end{proof}
 
 \begin{theorem}[Amitsur]\label{thm:amitsur}
-	(\cite[][Lemma~35.3.6, Tag 023M]{stacks-project})
+	(\cite[][Tag 023M]{stacks-project})
 	Let $R\to S$ be faithfully flat. Then for every $R$-module $M$ the augmented Amitsur complex is exact. In particular
 	\[
 	M\xrightarrow{\ \varepsilon\ }S\otimes_RM\ \substack{\xrightarrow{\ d^0\ }\\[-0.2em]\xrightarrow[\ d^1\ ]{}}\ S\otimes_RS\otimes_RM,\qquad d^0(s\otimes m)=1\otimes s\otimes m,\quad d^1(s\otimes m)=s\otimes1\otimes m,
@@ -533,7 +533,7 @@ Here $U\times_XU=\Specof{S\otimes_RS}$, and $\mathrm{pr}_0=d_1$, $\mathrm{pr}_1=
 \[
 \varphi:N\otimes_RS\xrightarrow{\ \cong\ }S\otimes_RN\qquad\text{with}\qquad\varphi_{02}=\varphi_{12}\circ\varphi_{01}.
 \]
-Here $\varphi_{01}=\varphi\otimes\mathrm{id}_S$, $\varphi_{12}=\mathrm{id}_S\otimes\varphi$, and $\varphi_{02}$ is the base change of $\varphi$ along $d^1:S\otimes_RS\to S^{\otimes_R3}$, $s\otimes t\mapsto s\otimes1\otimes t$, since $\mathrm{pr}_{01},\mathrm{pr}_{12},\mathrm{pr}_{02}$ correspond to $d^2,d^0,d^1$. Morphisms are $S$-linear maps $a:N\to N'$ with $\varphi'\circ(a\otimes\mathrm{id}_S)=(\mathrm{id}_S\otimes a)\circ\varphi$. This is exactly \cite[][Definition~35.3.1, Tag 023F]{stacks-project}. For an $R$-module $M$, the canonical descent datum of Definition~\ref{con:pullback-to-descent} is
+Here $\varphi_{01}=\varphi\otimes\mathrm{id}_S$, $\varphi_{12}=\mathrm{id}_S\otimes\varphi$, and $\varphi_{02}$ is the base change of $\varphi$ along $d^1:S\otimes_RS\to S^{\otimes_R3}$, $s\otimes t\mapsto s\otimes1\otimes t$, since $\mathrm{pr}_{01},\mathrm{pr}_{12},\mathrm{pr}_{02}$ correspond to $d^2,d^0,d^1$. Morphisms are $S$-linear maps $a:N\to N'$ with $\varphi'\circ(a\otimes\mathrm{id}_S)=(\mathrm{id}_S\otimes a)\circ\varphi$. This is exactly \cite[][Tag 023F]{stacks-project}. For an $R$-module $M$, the canonical descent datum of Definition~\ref{con:pullback-to-descent} is
 \begin{align*}
 	f^*M &= (S\otimes_RM,\mathrm{can})\\
 	\mathrm{can}:(S\otimes_RM)\otimes_RS &\longrightarrow S\otimes_R(S\otimes_RM) \\
@@ -549,7 +549,7 @@ an $R$-submodule of $N$. If $a:(N,\varphi)\to(N',\varphi')$ is a morphism, then 
 
 
 \begin{theorem}[Faithfully flat descent for modules]\label{thm:faithfully-flat-descent-modules}
-	(\cite[][Proposition~35.3.9, Tag 023N]{stacks-project})
+	(\cite[][Tag 023N]{stacks-project})
 	Let $R\to S$ be faithfully flat and $f:\Specof{S}\to\Specof{R}$. Then
 	\[
 	f^*:\Mod_R\longrightarrow\Desc(S/R),\qquad M\longmapsto(S\otimes_RM,\mathrm{can}),
@@ -697,7 +697,7 @@ Proposition \ref{lem:quotient-by-etale-eq}. It shows that the quotient map
 $U\to U/R$ of an \etale\ equivalence relation is representable by schemes, which is the missing step in proving that $U/R$ is an algebraic space.
 
 \begin{lemma}\label{lem:sep-loc-qf-descent}
-	(\cite[Tag 02W8]{stacks-project})
+	(\cite[][Tag 02W8]{stacks-project})
 	Let $\{T_i\to T\}_{i\in I}$ be an fppf covering of schemes.
 	Let $(Y_i/T_i,\varphi_{ij})$ be a descent datum relative to $\{T_i\to T\}$,
 	i.e. schemes $Y_i$ over $T_i$ and isomorphisms of
