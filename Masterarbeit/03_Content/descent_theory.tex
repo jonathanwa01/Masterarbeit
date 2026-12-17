@@ -1,6 +1,6 @@
 \chapter{Descent Theory}\label{chap:descent-theory}
 
-In Chapter~\ref{chap:grothendieck-topologies} we formulated the sheaf condition via the \v{C}ech nerve: A presheaf of sets $F$ satisfies descent along $p:U\to X$ if
+In Chapter~\ref{chap:grothendieck-topology} we formulated the sheaf condition via the \v{C}ech nerve: A presheaf of sets $F$ satisfies descent along $p:U\to X$ if
 \[
 F(X)\xrightarrow{\ \sim\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
 \]
@@ -394,7 +394,7 @@ is an equivalence.
 \end{remark}
 
 \begin{remark}[Sets, groupoids and categories]\label{rem:desc-sets}
-	Definition~\ref{def:classical-descent-data} contains the sheaf condition of Chapter~\ref{chap:grothendieck-topologies} and the descent condition for stacks as special cases.
+	Definition~\ref{def:classical-descent-data} contains the sheaf condition of Chapter~\ref{chap:grothendieck-topology} and the descent condition for stacks as special cases.
 	\begin{enumerate}
 		\item \textbf{Sets.} Let $F:\CatC^{\op}\to\Set$ be a presheaf, regarded as a pseudofunctor with discrete values. An isomorphism $\mathrm{pr}_0^*\xi\to\mathrm{pr}_1^*\xi$ in the discrete category $F(U\times_XU)$ exists if and only if $\mathrm{pr}_0^*\xi=\mathrm{pr}_1^*\xi$, and then it is the identity, so the cocycle condition is automatic. Hence $\Desc_f(F)$ is the discrete category on $\Eq\bigl(F(U)\rightrightarrows F(U\times_XU)\bigr)$, and $F$ satisfies descent along $f$ in the sense of Definition~\ref{con:pullback-to-descent} if and only if it does so in the sense of Definition~\ref{def:cech-descent}, by Proposition~\ref{prop:cech-descent-equalizer}.
 		\item \textbf{Groupoids.} If $F$ is fibred in groupoids, the gluing isomorphisms are additional data and the cocycle condition is a genuine condition. Every morphism of descent data is invertible, so $\Desc_f(F)$ is a groupoid. This is the situation of Definition~\ref{def:stack}.
