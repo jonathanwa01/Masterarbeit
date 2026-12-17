@@ -100,7 +100,7 @@ algebraically.
 
 
 \begin{definition}
-	Let $f:X\to Y$ be a morphism. The
+	Let $f:X\to Y$ be a morphism of schemes. The
 	sheaf of  differentials
 	$\Omega_{X/Y}$ is the quasi-coherent
 	$\mathcal{O}_X$-module obtained by gluing the modules
@@ -131,7 +131,7 @@ algebraically.
 
 \begin{definition}[Unramified morphism]
 	\label{def:unramified-morphism}
-	A morphism $f:X\to Y$ is \emph{unramified} if it
+	A morphism $f:X\to Y$ of schemes is unramified if it
 	is locally of finite type and
 	\[
 	\Omega_{X/Y}=0.
@@ -140,10 +140,10 @@ algebraically.
 
 \begin{definition}[\Etale\ morphism]
 	\label{def:etale-morphism}
-	A morphism $f:X\to Y$ is \emph{\etale} if it is
+	A morphism $f:X\to Y$ of schemes is \etale\ if it is
 	flat, locally of finite presentation, and unramified.
 	
-	We say that $f$ is \etale\ \emph{at} $x\in X$
+	We say that $f$ is \etale\ at $x\in X$
 	if there exists an open neighbourhood $U\subseteq X$
 	of $x$ such that $f|_U:U\to Y$ is \etale.
 \end{definition}
@@ -392,7 +392,7 @@ algebraically.
 \begin{lemma}[\Etale\ is local on the source]
 	\label{lem:etale-local-on-source}
 	(\cite[][Tag 02GJ]{stacks-project})
-	Let $f:X\to Y$ be a morphism and let
+	Let $f:X\to Y$ be a morphism of schemes and let
 	$X=\bigcup_i U_i$ be an open covering.
 	Then $f$ is \etale\ if and only if each
 	restriction $f|_{U_i}:U_i\to Y$ is \etale.
@@ -406,7 +406,7 @@ algebraically.
 \begin{corollary}[Disjoint unions]
 	\label{cor:etale-disjoint-union}
 	Let $\{X_i\to Y\}_{i\in I}$ be a family of
-	morphisms. Then
+	morphisms of schemes. Then
 	\[
 	\coprod_{i\in I}X_i\longrightarrow Y
 	\]
@@ -444,7 +444,7 @@ algebraically.
 
 \begin{lemma}[Further consequences]
 	\label{lem:etale-consequences}
-	Let $f:X\to Y$ be \etale. Then:
+	Let $f:X\to Y$ be an \etale\ morphism of schemes. Then:
 	\begin{enumerate}
 		\item $f$ is locally of finite presentation;
 		\item $f$ is flat;
@@ -662,7 +662,7 @@ moduli spaces.
 
 \begin{lemma}[Diagonal criterion for unramifiedness]
 	\label{lem:unramified-diagonal}
-	Let $f:X\to Y$ be a morphism.
+	Let $f:X\to Y$ be a morphism of schemes.
 	\begin{enumerate}
 		\item If $f$ is unramified, its diagonal
 		\[
@@ -677,7 +677,7 @@ moduli spaces.
 
 \begin{corollary}[Diagonal of an \etale\ morphism]
 	\label{cor:etale-separated-diagonal}
-	Let $f:X\to Y$ be \etale. Then
+	Let $f:X\to Y$ be an \etale\ morphism of schemes. Then
 	$\Delta_{X/Y}$ is an open immersion.
 	If $f$ is also separated, its diagonal is an open
 	and closed immersion. In that case there is a
@@ -715,7 +715,7 @@ moduli spaces.
 \begin{lemma}[Unramified monomorphisms]
 	\label{lem:unramified-monomorphism}
 	(\cite[][Tag 05VH]{stacks-project})
-	Let $f:X\to Y$ be unramified.
+	Let $f:X\to Y$ be an unramified morphism of schemes.
 	Then $f$ is a monomorphism if and only if it is
 	universally injective.
 \end{lemma}
@@ -723,7 +723,7 @@ moduli spaces.
 \begin{proposition}[Open immersion criterion]
 	\label{prop:etale-open-immersion}
 	(\cite[][Tag 02LC]{stacks-project})
-	A morphism $f:X\to Y$ is an open immersion if and
+	A morphism $f:X\to Y$ of schemes is an open immersion if and
 	only if it is \etale\ and universally injective.
 	In particular, an \etale\ monomorphism is an
 	open immersion.
