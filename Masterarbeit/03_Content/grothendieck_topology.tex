@@ -15,17 +15,17 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 \begin{definition}[Site]\label{def:site}
 	(\cite[][Definition 2.24]{vistoli2007notes})
-	Let $\CatC$ be a category. A \emph{Grothendieck topology} on $\CatC$ assigns to each object $X\in\CatC$ a collection of families of morphisms $\{U_i\to X\}_{i\in I}$, called \emph{coverings} of $X$, such that:
+	Let $\CatC$ be a category. A Grothendieck topology on $\CatC$ assigns to each object $X\in\CatC$ a collection of families of morphisms $\{U_i\to X\}_{i\in I}$, called coverings of $X$, such that:
 	\begin{enumerate}
 		\item If $V\to X$ is an isomorphism, then $\{V\to X\}$ is a covering.
 		\item (Base change) If $\{U_i\to X\}_{i\in I}$ is a covering and $Y\to X$ is any morphism, then the fiber products $U_i\times_X Y$ exist and $\{U_i\times_X Y\to Y\}_{i\in I}$ is a covering of $Y$.
 		\item (Composition) If $\{U_i\to X\}_{i\in I}$ is a covering and for each $i$ the family $\{V_{ij}\to U_i\}_{j\in J_i}$ is a covering, then $\{V_{ij}\to U_i\to X\}_{i\in I,\,j\in J_i}$ is a covering of $X$.
 	\end{enumerate}
-	A category together with a Grothendieck topology is called a \emph{site}.
+	A category together with a Grothendieck topology is called a site.
 \end{definition}
 
 \begin{remark}[Sieves]\label{rem:sieves}
-	In \cite{MacLaneMoerdijk1992}, a Grothendieck topology is defined in terms of sieves. A \emph{sieve} on $X$ is a subfunctor $S\subset h_X=\Hom_\CatC(-,X)$ (\cite[][p.~38]{MacLaneMoerdijk1992}). A Grothendieck topology in this sense assigns to every $X$ a collection $J(X)$ of sieves on $X$, called \emph{covering sieves}, such that (\cite[][Sec.~III.2, Def.~1]{MacLaneMoerdijk1992}):
+	In \cite{MacLaneMoerdijk1992}, a Grothendieck topology is defined in terms of sieves. A sieve on $X$ is a subfunctor $S\subset h_X=\Hom_\CatC(-,X)$ (\cite[][p.~38]{MacLaneMoerdijk1992}). A Grothendieck topology in this sense assigns to every $X$ a collection $J(X)$ of sieves on $X$, called covering sieves, such that (\cite[][Sec.~III.2, Def.~1]{MacLaneMoerdijk1992}):
 	\begin{enumerate}
 		\item the maximal sieve $h_X$ belongs to $J(X)$;
 		\item if $S\in J(X)$ and $f:Y\to X$ is a morphism, then $f^*S=\{g:Z\to Y\mid f\circ g\in S\}$ belongs to $J(Y)$;
@@ -40,7 +40,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 
 \begin{definition}[Standard topologies on schemes]\label{def:standard-sites}
-	For a topology $\tau \in \{\mathrm{Zariski}, \text{\etale}, \mathrm{fppf}\}$ a family of morphisms of schemes $\{f_i:U_i \to X\}_{i\in I}$ is a \emph{$\tau$-covering} if
+	For a topology $\tau \in \{\mathrm{Zariski}, \text{\etale}, \mathrm{fppf}\}$ a family of morphisms of schemes $\{f_i:U_i \to X\}_{i\in I}$ is a $\tau$-covering if
 	\begin{enumerate}
 		\item each $f_i$ is an open immersion (Zariski), \etale\ (\etale), or flat and locally of finite presentation (fppf), respectively, and
 		\item the family is jointly surjective, i.e.\ $X=\bigcup_{i\in I} f_i(U_i)$.
@@ -113,11 +113,11 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 \begin{definition}[Simplicial and cosimplicial objects]\label{def:simplicial-objects}
 	Let $\Delta$ denote the simplex category, whose objects are the finite ordered sets $[n]=\{0<1<\dots<n\}$ for $n\geq 0$ and whose morphisms are non-decreasing maps. For $0\le i\le n$ we write $\delta^i:[n-1]\to[n]$ for the injection omitting $i$ and $\sigma^i:[n+1]\to[n]$ for the surjection repeating $i$.
-	A \emph{simplicial object} in a category $\CatC$ is a functor $X_\bullet:\Delta^{\op}\to\CatC$, and a \emph{cosimplicial object} is a functor $X^\bullet:\Delta\to\CatC$. We write $d_i:=X(\delta^i)$, $s_i:=X(\sigma^i)$ for the face and degeneracy maps of a simplicial object, and $d^i:=X(\delta^i)$, $s^i:=X(\sigma^i)$ for the coface and codegeneracy maps of a cosimplicial object.
+	A simplicial object in a category $\CatC$ is a functor $X_\bullet:\Delta^{\op}\to\CatC$, and a cosimplicial object is a functor $X^\bullet:\Delta\to\CatC$. We write $d_i:=X(\delta^i)$, $s_i:=X(\sigma^i)$ for the face and degeneracy maps of a simplicial object, and $d^i:=X(\delta^i)$, $s^i:=X(\sigma^i)$ for the coface and codegeneracy maps of a cosimplicial object.
 \end{definition}
 
 \begin{definition}[\v{C}ech nerve]\label{def:cech-nerve}
-	Let $\CatC$ be a category with fiber products and let $p:U\to X$ be a morphism. The \emph{\v{C}ech nerve} of $p$ is the simplicial object $(U/X)_\bullet$ in $\CatC_{/X}$ with
+	Let $\CatC$ be a category with fiber products and let $p:U\to X$ be a morphism. The \v{C}ech nerve of $p$ is the simplicial object $(U/X)_\bullet$ in $\CatC_{/X}$ with
 	\[
 	(U/X)_n = U^{\times_X(n+1)} = \underbrace{U\times_X\cdots\times_X U}_{n+1\text{ factors}},
 	\]
@@ -136,7 +136,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 \begin{remark}[Homotopical meaning]\label{rem:cech-homotopy}
 	The \v{C}ech nerve is the $0$-coskeleton of $U$ in $\CatC_{/X}$: a morphism of simplicial objects $Y_\bullet\to(U/X)_\bullet$ over $X$ is the same as a morphism $Y_0\to U$ over $X$. If $\CatC=\Set$ and $p$ is surjective, then $(U/X)_\bullet$ is the nerve of the equivalence relation $U\times_X U\rightrightarrows U$, and every fiber of $(U/X)_\bullet\to X$ is the nerve of a contractible groupoid (the indiscrete groupoid on a nonempty set). Hence, $(U/X)_\bullet\to X$ is a weak equivalence of simplicial sets, where $X$ is regarded as a constant simplicial set.
-	More generally, if $p$ admits a section $s$, the augmented \v{C}ech nerve has an \emph{extra degeneracy} induced by $s$, which gives a contraction (see \cite[][Tag 019Z]{stacks-project}). Faithfully flat descent can be read as the algebraic analogue of this fact, which we see later in Chapter \ref{chap:descent-theory}.
+	More generally, if $p$ admits a section $s$, the augmented \v{C}ech nerve has an extra degeneracy induced by $s$, which gives a contraction (see \cite[][Tag 019Z]{stacks-project}). Faithfully flat descent can be read as the algebraic analogue of this fact, which we see later in Chapter \ref{chap:descent-theory}.
 \end{remark}
 
 \begin{lemma}[\v{C}ech nerve of a disjoint union]\label{lem:cech-nerve-coproduct}
@@ -183,7 +183,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 
 
 \begin{definition}[Sheaf on a site]\label{def:sheaf-on-cite}
-	Let $(\CatC,\tau)$ be a site and $F:\CatC^{\op}\to\Set$ a presheaf. Let $\mathcal{U}=\{f_i:U_i\to X\}_{i\in I}$ be a family of morphisms such that the fiber products $U_i\times_X U_j$ exist. We say that $F$ \emph{satisfies the sheaf condition for $\mathcal{U}$} if
+	Let $(\CatC,\tau)$ be a site and $F:\CatC^{\op}\to\Set$ a presheaf. Let $\mathcal{U}=\{f_i:U_i\to X\}_{i\in I}$ be a family of morphisms such that the fiber products $U_i\times_X U_j$ exist. We say that $F$ satisfies the sheaf condition for $\mathcal{U}$ if
 	\begin{equation}\label{eq:sheaf-condition-equalizer}
 		\begin{tikzcd}
 			{F(X)} & {\prod_iF(U_i)} & {\prod_{i,j}F(U_i\times_X U_j)}
@@ -196,7 +196,7 @@ We work with the formulation of Grothendieck topologies in terms of covering fam
 \end{definition}
 
 \begin{definition}[\v{C}ech descent]\label{def:cech-descent}
-	Let $\CatC$ be a category with fiber products, $F:\CatC^{\op}\to\Set$ a presheaf and $p:U\to X$ a morphism. Applying $F$ to the augmented \v{C}ech nerve gives an augmented cosimplicial set $F(X)\to F((U/X)_\bullet)$. We say that $F$ \emph{satisfies descent along $p$} if the induced map
+	Let $\CatC$ be a category with fiber products, $F:\CatC^{\op}\to\Set$ a presheaf and $p:U\to X$ a morphism. Applying $F$ to the augmented \v{C}ech nerve gives an augmented cosimplicial set $F(X)\to F((U/X)_\bullet)$. We say that $F$ satisfies descent along $p$ if the induced map
 	\[
 	F(X)\longrightarrow\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr)
 	\]
@@ -285,9 +285,9 @@ To pass from covering families to single morphisms we need that $F$ converts dis
 
 \begin{lemma}[Sheafification]\label{lem:sheafification}
 	(\cite[][p.~134]{MacLaneMoerdijk1992})
-	Let $(\CatC,\tau)$ be a small site. Then the inclusion $\iota:\Sh{\CatC,\tau}\hookrightarrow\PshC$ admits a left adjoint $(-)^\sharp$, called \emph{sheafification}.
+	Let $(\CatC,\tau)$ be a small site. Then the inclusion $\iota:\Sh{\CatC,\tau}\hookrightarrow\PshC$ admits a left adjoint $(-)^\sharp$, called sheafification.
 \end{lemma}
 
 \begin{remark}[Representable presheaves]\label{rem:representable-forward}
-	A site is \emph{subcanonical} if every representable presheaf $h_X=\Hom_\CatC(-,X)$ is a sheaf. The most important example for us is that all sites $\Sch_\tau$ of Definition~\ref{def:standard-sites} are subcanonical. In fact $h_X$ satisfies the sheaf condition even for all fpqc coverings, which we do not want to define nor further investigate. We prove this in Theorem~\ref{thm:representable-fppf-sheaf} as a consequence of fppf descent for quasi-coherent sheaves (Theorem~\ref{thm:fppf-descent-qcoh}). By the Yoneda lemma, the functor $X\mapsto h_X$ is then a fully faithful embedding of $\Sch$ into $\Sh{\Sch_\tau}$, and we will identify a scheme with the sheaf it represents.
+	A site is subcanonical if every representable presheaf $h_X=\Hom_\CatC(-,X)$ is a sheaf. The most important example for us is that all sites $\Sch_\tau$ of Definition~\ref{def:standard-sites} are subcanonical. In fact $h_X$ satisfies the sheaf condition even for all fpqc coverings, which we do not want to define nor further investigate. We prove this in Theorem~\ref{thm:representable-fppf-sheaf} as a consequence of fppf descent for quasi-coherent sheaves (Theorem~\ref{thm:fppf-descent-qcoh}). By the Yoneda lemma, the functor $X\mapsto h_X$ is then a fully faithful embedding of $\Sch$ into $\Sh{\Sch_\tau}$, and we will identify a scheme with the sheaf it represents.
 \end{remark}

@@ -4,7 +4,7 @@ In Chapter~\ref{chap:grothendieck-topology} we formulated the sheaf condition vi
 \[
 F(X)\xrightarrow{\ \cong\ }\lim_{[n]\in\Delta}F\bigl((U/X)_n\bigr),
 \]
-and by Lemma~\ref{lem:tot-cosimplicial-set} only the truncation $\Delta_{\le 1}$ of the indexing category matters, since $\Set$ is a $1$ category and all higher coherence are satisfied automatically. Hence, the condition becomes an equalizer condition on $U$ and $U\times_XU$. In this chapter $F$ takes values in categories and groupoids, the main examples being quasi-coherent sheaves and modules. Two things change. First, pullbacks compose only up to canonical isomorphism, so $F$ is a \emph{pseudofunctor} rather than a functor.
+and by Lemma~\ref{lem:tot-cosimplicial-set} only the truncation $\Delta_{\le 1}$ of the indexing category matters, since $\Set$ is a $1$ category and all higher coherence are satisfied automatically. Hence, the condition becomes an equalizer condition on $U$ and $U\times_XU$. In this chapter $F$ takes values in categories and groupoids, the main examples being quasi-coherent sheaves and modules. Two things change. First, pullbacks compose only up to canonical isomorphism, so $F$ is a pseudofunctor rather than a functor.
 Second, compatibility of local data is no longer an equality on $U\times_XU$ but a specified isomorphism, which in fact has to satisfy a cocycle condition on $U\times_XU\times_XU$.
 These changes reflect the $2$-categorical nature of \Grpd.
 
@@ -32,15 +32,15 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 
 \begin{definition}
 	Let $\mathcal{C}$ be a category.
-	A \emph{category over $\mathcal{C}$} is a category
+	A category over $\mathcal{C}$ is a category
 	$\mathcal{F}$ equipped with a functor
 	\[
 	p:\mathcal{F}\longrightarrow\mathcal{C}.
 	\]
-	An object $\xi$ lies \emph{over} $U$ if $p(\xi)=U$, and
+	An object $\xi$ lies over $U$ if $p(\xi)=U$, and
 	a morphism $a$ lies over $f$ if $p(a)=f$.
 	
-	The \emph{fibre} over $U$, denoted $\mathcal{F}(U)$, is the
+	The fibre over $U$, denoted $\mathcal{F}(U)$, is the
 	category whose objects lie over $U$ and whose morphisms lie
 	over $\mathrm{id}_U$.
 \end{definition}
@@ -244,7 +244,7 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 \begin{example}\label{ex:fibred-categories}
 	\leavevmode
 	\begin{enumerate}
-		\item \emph{Modules.}
+		\item Modules.
 		We denote by $\Aff$ the category $\Ring^\op$ of affine schemes.
 		Let $\mathcal{M}\to\Aff$ have objects $(\Specof{A}, M)$ with $M\in\Mod_A$.
 		A morphism
@@ -261,7 +261,7 @@ We will later see, that the both approaches, fibred categories and pseudofunctor
 		Again, $(g, u)$ is cartesian if and only if
 		$u$ is an isomorphism (\cite[][Tags 01IB, 01I9]{stacks-project}, $M\mapsto\widetilde{M}$)
 		
-		\item \emph{Quasi-coherent sheaves.}
+		\item Quasi-coherent sheaves.
 		Let $\mathcal{Q}\to\Sch$ be the category whose objects
 		are pairs $(T, \mathcal{E})$ with
 		$\mathcal{E}\in\QCoh(T)$.
@@ -385,7 +385,7 @@ is an equivalence.
 	\[
 	f_F^*:F(X)\longrightarrow\Desc_f(F).
 	\]
-	We say that $F$ \emph{satisfies descent along $f$} if this functor is an equivalence of categories. Descent data in its essential image are called \emph{effective}.
+	We say that $F$ satisfies descent along $f$ if this functor is an equivalence of categories. Descent data in its essential image are called effective.
 \end{definition}
 
 \begin{remark}[The normalization is automatic]\label{rem:normalization-automatic}
@@ -462,7 +462,7 @@ Let $R\to S$ be a ring map, $X=\Specof{R}$ and $U=\Specof{S}$. Since fibre produ
 	\[
 	0\to M\xrightarrow{\ \varepsilon\ }S\otimes_RM\xrightarrow{\ \partial\ }S\otimes_RS\otimes_RM\xrightarrow{\ \partial\ }\cdots,\qquad\partial=\sum_{i}(-1)^id^i,
 	\]
-	is the \emph{(augmented) Amitsur complex} of $M$.
+	is the (augmented) Amitsur complex of $M$.
 \end{definition}
 
 The homotopical input is the following standard fact: An augmented cosimplicial object with an extra codegeneracy is contractible. To state it uniformly, regard the augmentation as the coface $d^0:M^{-1}\to M^0$.
@@ -560,9 +560,9 @@ an $R$-submodule of $N$. If $a:(N,\varphi)\to(N',\varphi')$ is a morphism, then 
 \begin{proof}
 	It suffices to construct natural isomorphisms $\eta:\mathrm{id}\Rightarrow(-)^\varphi\circ f^*$ and $\epsilon:f^*\circ(-)^\varphi\Rightarrow\mathrm{id}$.
 	
-	\emph{Unit.} Let $M$ be an $R$-module. For $x\in S\otimes_RM$ we have $\mathrm{can}(x\otimes1)=d^1(x)$ and $1\otimes x=d^0(x)$ in $S\otimes_RS\otimes_RM$, where $d^0,d^1$ are as in Theorem~\ref{thm:amitsur}. Hence $(S\otimes_RM)^{\mathrm{can}}=\Eq(d^0,d^1)$, and $\eta_M:M\to(S\otimes_RM)^{\mathrm{can}}$, $m\mapsto1\otimes m$ is an isomorphism by Theorem~\ref{thm:amitsur}.
+	Unit. Let $M$ be an $R$-module. For $x\in S\otimes_RM$ we have $\mathrm{can}(x\otimes1)=d^1(x)$ and $1\otimes x=d^0(x)$ in $S\otimes_RS\otimes_RM$, where $d^0,d^1$ are as in Theorem~\ref{thm:amitsur}. Hence $(S\otimes_RM)^{\mathrm{can}}=\Eq(d^0,d^1)$, and $\eta_M:M\to(S\otimes_RM)^{\mathrm{can}}$, $m\mapsto1\otimes m$ is an isomorphism by Theorem~\ref{thm:amitsur}.
 	
-	\emph{Counit.} Let $(N,\varphi)$ be a descent datum and define $M:=N^\varphi$. Let
+	Counit. Let $(N,\varphi)$ be a descent datum and define $M:=N^\varphi$. Let
 	\[
 	\epsilon:S\otimes_RM\longrightarrow N,\qquad s\otimes m\longmapsto sm .
 	\]
@@ -639,7 +639,7 @@ is an equalizer.
 	holds for faithfully flat morphisms between affine
 	schemes. We reduce to this case using Zariski gluing.
 	
-	\emph{Affine refinements.}
+	Affine refinements.
 	Suppose first that $X$ is affine.
 	Choose an affine open cover $\{V_i\}_{i\in I}$ of $U$.
 	Since fppf morphisms are open, the images $f(V_i)$ cover $X$ by open subsets. By quasi-compactness of $X$ ($X$ is affine), we can chose a finite subset $\{1, \dots, r\}\subset I$, such that
@@ -653,7 +653,7 @@ is an equalizer.
 	\]
 	is again faithfully flat and $T\times_X V$ is affine.
 	
-	\emph{Full faithfulness.}
+	Full faithfulness.
 	Lets assume $X$ affine to be affine, let
 	$\mathcal{F},\mathcal{G}\in\QCoh(X)$ and let
 	\[
@@ -960,7 +960,7 @@ We now deduce that every scheme defines a sheaf for the fppf topology, and also 
 	for the projections, and choose an affine open covering
 	$X=\bigcup_{i\in I}X_i$.
 	
-	\emph{Uniqueness.}
+	Uniqueness.
 	Let $g,g':T\to X$ satisfy $g\circ p=g'\circ p$.
 	Since $p$ is surjective, the equality
 	\[
@@ -977,7 +977,7 @@ We now deduce that every scheme defines a sheaf for the fppf topology, and also 
 	Lemma~\ref{lem:representable-affine-target}.
 	As the $T_i$ cover $T$, we obtain $g=g'$.
 	
-	\emph{Existence.}
+	Existence.
 	Let $f:U\to X$ be a morphism such that
 	\begin{align}\label{eq:compability-condition}
 		f\circ\mathrm{pr}_1=f\circ\mathrm{pr}_2.
