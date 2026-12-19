@@ -1,6 +1,6 @@
 \chapter{\Etale\ Morphisms}\label{chap:etale-morphisms}
 
-\Etale\ morphisms are the central class of morphisms in this thesis: they define the \etale\ topology, algebraic spaces and Deligne Mumford stacks are \etale\ locally schemes, and the Keel Mori theorem is proven by gluing local coarse moduli spaces along \etale\ morphisms.
+\Etale\ morphisms are the central class of morphisms in this thesis. They define the \etale\ topology and algebraic spaces. Deligne Mumford stacks are \etale\ locally schemes, and the Keel Mori theorem is proven by gluing local coarse moduli spaces along \etale\ morphisms.
 In this chapter we collect the definitions and properties of \etale\ morphisms of schemes that are used later.
 
 We define \etale\ morphisms using flatness and vanishing
@@ -17,8 +17,8 @@ Stacks Project.
 
 \begin{definition}[Finiteness conditions]\label{def:lft-lfp}
 	A morphism of schemes $f:X\to Y$ is called
-	\emph{locally of finite type}, respectively
-	\emph{locally of finite presentation}, if for every
+	locally of finite type, respectively
+	locally of finite presentation, if for every
 	pair of affine open subschemes
 	\[
 	U=\Specof{B}\subseteq X,
@@ -44,7 +44,7 @@ algebraically.
 
 \begin{definition}
 	Let $A \to B$ be a ring homomorphism and let $M$ be a
-	$B$-module. An \emph{$A$-derivation} from $B$ to $M$ is an
+	$B$-module. An $A$-derivation from $B$ to $M$ is an
 	additive map $d:B\to M$ such that
 	\[
 	d(bb')=bd(b')+b'd(b)
@@ -562,14 +562,13 @@ description.
 
 \begin{remark}
 	More generally, let $K$ be an arbitrary field.
-	A $K$-algebra $A$ is \etale\ over $K$ if and only if
+	A $K$-algebra $A$ is \etale\ over $K$ if and only if there isa $K$-algebra isomorphism
 	\[
 	A \cong \prod_{i=1}^{n} L_i
 	\]
-	as $K$-algebras, where each $L_i/K$ is a finite
-	separable field extension
+	and each $L_i/K$ is a finite separable field extension
 	(\cite[][Tag 02GL]{stacks-project}).
-	This reflects the structure of finite separable field extension being \etale\ morphisms of closed points being as in Example \ref{ex:finite-separable-etale}.
+	This reflects the structure of finite separable field extension, which are \etale\ morphisms of closed points, see Example \ref{ex:finite-separable-etale}.
 \end{remark}
 
 \begin{example}[A nonreduced point]	
@@ -650,14 +649,14 @@ description.
 \end{proof}
 
 \begin{remark}
-	The index set $I$ need not be finite.
+	The index set $I$ does not need to be finite.
 	Thus an \etale\ scheme over an algebraically closed field is a disjoint
-	union of closed points, but need not be a finite scheme over that field.
+	union of closed points, but not necessarily a finite scheme over that field.
 \end{remark}
 
-\section{Diagonals and open immersions}
+\section{Diagonals and Open Immersions}
 The following geometric characterisation of unramifiedness
-is especially important in the construction of coarse
+is especially important for the construction of coarse
 moduli spaces.
 
 \begin{lemma}[Diagonal criterion for unramifiedness]
@@ -693,9 +692,7 @@ moduli spaces.
 \end{corollary}
 
 \begin{proof}
-	An \etale\ morphism is unramified by definition,
-	so its diagonal is an open immersion by
-	Lemma~\ref{lem:unramified-diagonal}.
+	An \etale\ morphism is unramified by definition. Therefore its diagonal is an open immersion by Lemma~\ref{lem:unramified-diagonal}.
 	If $f$ is separated, its diagonal is also a closed
 	immersion by definition. Its image and the
 	complementary open subscheme are therefore both
