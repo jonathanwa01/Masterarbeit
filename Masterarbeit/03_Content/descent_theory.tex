@@ -23,7 +23,7 @@ The classical description arises naturally from the $2$-categorical totalization
 	\arrow[shift left=2, from=1-3, to=1-4]
 	\arrow[shift right=2, from=1-3, to=1-4]
 \end{tikzcd}\]
-In higher-categorical treatments, descent is formulated as such a totalization over the augmented \v{C}ech nerve, see \cite{khan2022stacks}. 
+In infinity-categories, descent is formulated as such a totalization over the augmented \v{C}ech nerve, see \cite{khan2022stacks}. 
 
 \section{Fibred Categories}
 
@@ -368,7 +368,7 @@ isomorphism, together with a coherence condition. The descent
 category is therefore the $2$-categorical analogue of this
 equalizer, expressed more conceptually as the totalization of
 the pseudofunctor applied to the \v{C}ech nerve. Studying descent
-asks whether the comparison
+asks if the comparison
 \[
 F(X)\longrightarrow \Desc_f(F)
 \cong \Tot F\bigl((U/X)_\bullet\bigr)
@@ -518,7 +518,7 @@ The homotopical input is the following standard fact: An augmented cosimplicial 
 \end{proof}
 
 \begin{remark}[Homotopical meaning]\label{rem:amitsur-homotopical}
-	Geometrically, $\Specof{\mu}$ is the diagonal $U\to U\times_XU$, a section of the base change $\mathrm{pr}_0:U\times_XU\to U$ of $f$ along itself. The augmented \v{C}ech nerve of a morphism with a section has an extra degeneracy and is therefore simplicially contractible (\cite[][Tag 019Z]{stacks-project}). Since faithfully flat base change along $f$ corresponds precisely to tensoring with $S$, after such a base change, the \v{C}ech nerve of $f$ becomes contractible, and faithfully flat base change detects exactness. Only exactness in degrees $\le0$ is needed for descent. The higher exactness says that quasi-coherent sheaves have vanishing \v{C}ech cohomology for affine fppf coverings, which we will not need.
+	The augmented \v{C}ech nerve of a morphism with a section has an extra degeneracy and is therefore simplicially contractible (\cite[][Tag 019Z]{stacks-project}). Since faithfully flat base change along $f$ corresponds precisely to tensoring with $S$, after such a base change, the \v{C}ech nerve of $f$ becomes contractible, and faithfully flat base change detects exactness.
 \end{remark}
 
 
@@ -631,7 +631,7 @@ is an equalizer.
 \end{theorem}
 
 \begin{remark}
-	In fact, this morphism is an equivalence of categories. However, we only invoke the fully faithfulness so we skip the heavy computation.
+	In fact, this morphism is an equivalence of categories. However, we only invoke the fully faithfulness and therefore we skip the heavy computation.
 \end{remark}
 
 \begin{proof}
@@ -679,14 +679,14 @@ is an equalizer.
 	therefore gives $a|_T=(f^*b)|_T$.
 	Hence $a=f^*b$, proving full faithfulness.
 	
-	For arbitrary $X$, the statement is Zariski local on $X$, so we apply the argument over an affine cover and the resulting morphisms agree on overlaps by uniqueness. Hence, they glue to a unique morphism, proving that $f^*$ is fully faithful.
+	For arbitrary $X$, the statement is Zariski local on $X$. Therefore, we apply the argument over an affine cover. The resulting morphisms agree on overlaps by uniqueness. Hence, they glue to a unique morphism, proving that $f^*$ is fully faithful.
 \end{proof}
 
 \begin{remark}
-	This proof perfectly illustrates how carefull one has to be when working
+	This proof illustrates perfectly how carefull one has to be when working
 	with iterated pullbacks.
-	For composable morphisms $u$ and $v$, the functors
-	$u^*v^*$ and $(v\circ u)^*$ are canonically isomorphic,
+	For composable morphisms $f$ and $g$, the functors
+	$f^*g^*$ and $(g\circ f)^*$ are canonically isomorphic,
 	rather than literally equal.
 	The canonical descent isomorphism records precisely
 	these identifications.
@@ -715,7 +715,7 @@ $U\to U/R$ of an \etale\ equivalence relation is representable by schemes, which
 \section{Representable presheaves are fppf sheaves}\label{sec:representable-fppf}
 
 
-We now deduce from fppf descent for quasi-coherent sheaves that every scheme defines a sheaf for the fppf topology, and hence for all topologies of Definition~\ref{def:standard-sites}. The argument has three steps:
+We now deduce that every scheme defines a sheaf for the fppf topology, and also for the \etale\ topology. The argument has three steps:
 \begin{enumerate}
 	\item The fully faithful part of Theorem~\ref{thm:fppf-descent-qcoh}, applied to the structure sheaf, shows that $T\mapsto\Gamma(T,\mathcal{O}_T)$ satisfies fppf descent.
 	\item Morphisms into an affine scheme $\Specof{A}$ are ring maps out of $A$, and the representable preshef $\Hom_{\Ring}(A,-)$ preserves limits. This gives the case of affine targets without any computation.
