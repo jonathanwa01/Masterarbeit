@@ -4,13 +4,12 @@
 \section*{From Homotopy Quotients to Stacks}
 
 Quotients are badly behaved in algebraic geometry, just as they are in topology.
-Let a finite group $G$ acts on a set $X$. The strict orbit set $X/G$ identifies
+Let $G$ be a finite group acting on a set $X$. The strict orbit set $X/G$ identifies
 points in the same orbit but forgets the stabilizers.
-The homotopy quotient $EG\times_G X$ remembers them: It is the classifying space
+The homotopy quotient $EG\times_G X$ remembers them. It is the classifying space
 of the action groupoid $G\times X\rightrightarrows X$, whose objects are the points
-of $X$ and whose morphisms $x\to y$ are the elements $g\in G$ with $gx=y$
-\cite[][Lecture~6]{jardine-homth}. 
-The stabilizer $G_x$ appears as the automorphism group of the point $x$ and there is an isomorphism $EG\times_G X\cong\bigsqcup_{[x]\in X/G}BG_x$.
+of $X$ and whose morphisms $x\to y$ are the elements $g\in G$ with $gx=y$ \cite[][]{jardine-homth}. 
+The stabilizer $G_x$ appears as the automorphism group of the point $x$ and there is an homotopy equivalence $EG\times_G X\simeq\bigsqcup_{[x]\in X/G}BG_x$.
 In topology, passing from $X/G$ to $EG\times_G X$ is the standard approach
 for non-free actions.
 
@@ -23,14 +22,14 @@ The fibre products are accordingly $2$-fibre products. These are homotopy pullba
 $\{U_i\to U\}$. This is exactly the formalism of the simplicial sets and $\infty$-categories familiar from algebraic topology, truncated to
 the first nontrivial level.
 The natural home of these objects is the $\infty$-category $\inftyStk$ of sheaves of $\infty$-groupoids. Algebraic spaces are special
-discrete ($0$-truncated) objects of $\inftyStk$, and the stacks of this thesis are its $1$-truncated objects.
+discrete ($0$-truncated) objects of $\inftyStk$.
 We work entirely in this $1$-truncated setting and use $2$-categorical language, while the higher viewpoint serves as motivation only.
 
 The standard example is the quotient stack $[\Specof{A}/G]$, which assigns to a
 scheme $T$ the groupoid of $G$-torsors $P\to T$ with a $G$-equivariant map
 $P\to \Specof{A}$.
 It is the algebraic counterpart of the Borel construction, and
-separated Deligne-Mumford stacks are those that are \etale-locally of this form \cite{alper2026stacks}.
+separated Deligne-Mumford stacks are \etale-locally of this form \cite{alper2026stacks}.
 
 \section*{Coarse Moduli Spaces}
 
